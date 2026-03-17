@@ -1,0 +1,650 @@
+{
+  "country": {
+    "name": "新加坡",
+    "slug": "singapore",
+    "region": "东南亚",
+    "official": "新加坡共和国",
+    "languages": [
+      "英语",
+      "中文",
+      "马来语",
+      "泰米尔语"
+    ],
+    "timezone": "UTC+8",
+    "currency": "SGD (新加坡元)"
+  },
+  "hero": {
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。重点覆盖宏观环境、云市场与竞争格局、营商环境与合规要点。",
+    "updateFrequency": "更新频率：季度更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：2026-02-10（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：中"
+  },
+  "executiveSummary": {
+    "marketPriority": "P1",
+    "entryMode": "区域总部 + 合规托管合作",
+    "timeToMarket": "6-12个月",
+    "investmentRange": "$5-10M",
+    "keyOpportunities": [
+      "区域总部与跨境业务集中，云需求高密度",
+      "金融与政府数字化推进，合规云与行业云空间大",
+      "高带宽与数据中心枢纽优势，适合构建区域节点"
+    ],
+    "criticalRisks": [
+      "市场规模有限、竞争极度激烈",
+      "数据中心能耗与审批限制，扩容受约束",
+      "人力与租金成本高，运营费用压力大"
+    ],
+    "competitivePosition": "AWS/Azure/GCP 主导高端市场，本地电信云补位，价格与服务竞争激烈。"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "US$0.50万亿",
+        "label": "GDP (2024E)",
+        "trend": "→",
+        "benchmark": "高收入经济体"
+      },
+      {
+        "value": "US$87,000",
+        "label": "人均 GDP (2024E)",
+        "trend": "→",
+        "benchmark": "全球领先"
+      },
+      {
+        "value": "592万",
+        "label": "人口 (2024E)",
+        "trend": "→",
+        "benchmark": "人口规模有限"
+      },
+      {
+        "value": "96%",
+        "label": "互联网普及率 (2024)",
+        "trend": "→",
+        "benchmark": "全球领先"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "阶段演进：长期由人民行动党主导，政治稳定性高，政策延续性强。",
+          "当前格局：政府以竞争力与治理效率为核心目标，营商政策高度可预期。"
+        ],
+        "core": "核心判断：政治稳定且政策连续性强，对外资总体友好但合规要求严格。"
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "增长特征：高收入、小型开放经济体，对外贸与全球周期高度敏感。",
+          "结构特征：金融、贸易、航运与高端服务占主导，区域总部经济突出。",
+          "金融与汇率：新元稳健，金融体系透明，资本流动自由。"
+        ],
+        "core": "核心判断：经济韧性依赖全球景气，适合作为区域枢纽而非规模市场。"
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "人口结构：人口规模小、老龄化趋势明显，高教育水平与国际化劳动力。",
+          "商业文化：制度与规则驱动，决策效率高，对合规与SLA要求严格。"
+        ],
+        "core": "核心判断：社会结构利于高价值数字服务，但成本高且市场容量有限。"
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "硬科技：政府推动先进制造与半导体供应链布局。",
+          "软科技：Smart Nation 与数字政府深度推进，AI 与数据治理投入高。",
+          "基础设施：高带宽、低时延与数据中心密集，但扩容受能耗政策影响。"
+        ],
+        "core": "核心判断：技术基础设施世界领先，是区域云与数据中心枢纽。"
+      }
+    ]
+  },
+  "cloudMarket": {
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "约 371.0 亿元人民币（2025E）",
+        "cagr": "约 23.07%（2025-2030）",
+        "features": "金融、跨境企业与区域总部需求强；国际云占主导。",
+        "trend": "混合云与多云成为主流，强调跨境合规与低时延。",
+        "shape": "公有云主导，金融与政府偏混合。"
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "约 301.7 亿元人民币（2025E）",
+        "cagr": "约 23.07%（公共云整体增速参考）",
+        "features": "数据平台、AI 与开发者平台需求强，企业云化成熟度高。",
+        "trend": "从 IaaS 向托管数据库与数据分析迁移。",
+        "shape": "公有云为主，监管行业偏混合。"
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "约 103.6 亿元人民币（2025E）",
+        "cagr": "约 23.07%（公共云整体增速参考）",
+        "features": "渗透率高，金融、企业服务与跨境SaaS集中。",
+        "trend": "合规托管与行业SaaS强化。",
+        "shape": "公有云为主，本地托管为补充。"
+      }
+    ],
+    "note": "备注：金额按 1 USD = 7.0 CNY 估算；IaaS 由公共云总量减 PaaS/SaaS 推算。",
+    "chart": {
+      "title": "云市场结构（2025E）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        371.0,
+        301.7,
+        103.6
+      ],
+      "valuePrecision": 1
+    },
+    "marketShare": {
+      "source": "Gartner 2024 Market Share (Worldwide). Local金额=各国2025E市场规模×2024全球份额",
+      "unit": "人民币亿元",
+      "fx": "按各国 cloudMarket.note 的汇率折算",
+      "valuePrecision": 2,
+      "categories": [
+        {
+          "title": "IaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Amazon",
+              "value": 139.98,
+              "local": false
+            },
+            {
+              "name": "Microsoft",
+              "value": 88.78,
+              "local": false
+            },
+            {
+              "name": "Google",
+              "value": 33.52,
+              "local": false
+            },
+            {
+              "name": "Alibaba Group",
+              "value": 26.88,
+              "local": false
+            },
+            {
+              "name": "Huawei",
+              "value": 15.3,
+              "local": false
+            }
+          ]
+        },
+        {
+          "title": "SaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Microsoft",
+              "value": 15.87,
+              "local": false
+            },
+            {
+              "name": "Salesforce",
+              "value": 10.71,
+              "local": false
+            },
+            {
+              "name": "SAP",
+              "value": 5.89,
+              "local": false
+            },
+            {
+              "name": "Oracle",
+              "value": 4.47,
+              "local": false
+            },
+            {
+              "name": "Workday",
+              "value": 3.61,
+              "local": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "厂商类型"
+    ],
+    "rows": [
+      [
+        "国际云：AWS",
+        "2010.04（Singapore Region）",
+        "Singapore Region",
+        "3",
+        "生态与服务完备",
+        "金融、跨境企业",
+        "区域枢纽",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Microsoft Azure",
+        "2010s（Southeast Asia）",
+        "Southeast Asia (Singapore)",
+        "3 (Zone-enabled最小值)",
+        "企业级生态与混合云",
+        "政府、金融、制造",
+        "企业级混合云",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Google Cloud",
+        "2017.06（Singapore Region）",
+        "Singapore (asia-southeast1)",
+        "3",
+        "数据分析与AI平台",
+        "数字原生、媒体",
+        "AI与数据驱动",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Alibaba Cloud",
+        "2015.08（Singapore DC）",
+        "Singapore",
+        "3",
+        "成本与亚洲生态",
+        "电商、游戏、出海",
+        "亚洲区域补充",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Tencent Cloud",
+        "—",
+        "视国家而定/合作伙伴",
+        "—",
+        "游戏与社交生态、跨境服务能力",
+        "互联网、游戏、出海",
+        "跨境覆盖补充",
+        "国际云厂商"
+      ],
+      [
+        "本地云厂商",
+        "长期",
+        "多城节点",
+        "3+",
+        "本地合规与渠道",
+        "政府、SOE",
+        "主权云/托管",
+        "本地云厂商"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "AWS",
+      "bullets": [
+        "发展历程：2010s 建立 Singapore Region。",
+        "区域：Asia Pacific (Singapore)。",
+        "可用区：3。",
+        "核心优势：产品与生态最完整。",
+        "战略判断：区域总部客户与跨境业务首选。"
+      ]
+    },
+    {
+      "title": "Microsoft Azure",
+      "bullets": [
+        "发展历程：以 Southeast Asia 区域服务企业客户。",
+        "区域：Southeast Asia (Singapore)。",
+        "可用区：3（Zone-enabled最小值）。",
+        "核心优势：企业软件栈与混合云能力。",
+        "战略判断：政企与传统行业渗透强。"
+      ]
+    },
+    {
+      "title": "Google Cloud",
+      "bullets": [
+        "发展历程：Singapore Region 服务数据密集型行业。",
+        "区域：Singapore (asia-southeast1)。",
+        "可用区：3。",
+        "核心优势：数据与AI能力突出。",
+        "战略判断：以 AI/数据平台差异化切入。"
+      ]
+    },
+    {
+      "title": "Alibaba Cloud",
+      "bullets": [
+        "发展历程：在新加坡建立区域节点承接东南亚客户。",
+        "区域：Singapore。",
+        "可用区：3。",
+        "核心优势：成本与中国生态。",
+        "战略判断：适合中国企业出海与电商场景。"
+      ]
+    },
+    {
+      "title": "本地云（Singtel, STT GDC 等）",
+      "bullets": [
+        "发展历程：电信与IDC厂商向云服务扩展。",
+        "区域：本地多节点。",
+        "可用区：3+。",
+        "核心优势：合规与数据中心资源。",
+        "战略判断：主权与托管合作伙伴。"
+      ],
+      "fullSpan": true
+    }
+  ],
+  "industries": [
+    {
+      "title": "游戏",
+      "bullets": [
+        "现状：以区域发行与跨境运营为主。",
+        "驱动：高消费力与高带宽。",
+        "趋势：跨境低时延与全球服架构需求上升。"
+      ]
+    },
+    {
+      "title": "社交娱乐",
+      "bullets": [
+        "现状：国际平台与本地内容并存。",
+        "驱动：高移动端渗透与广告预算。",
+        "趋势：内容合规与数据治理强化。"
+      ]
+    },
+    {
+      "title": "电商与生活服务",
+      "bullets": [
+        "现状：跨境电商与高客单价平台为主。",
+        "驱动：物流枢纽与支付体系成熟。",
+        "趋势：区域履约与跨境供应链优化。"
+      ]
+    },
+    {
+      "title": "通用 SaaS",
+      "bullets": [
+        "现状：SaaS 渗透率高，B2B集中。",
+        "驱动：企业数字化成熟。",
+        "趋势：行业SaaS与合规托管服务扩展。"
+      ]
+    },
+    {
+      "title": "技术服务",
+      "bullets": [
+        "现状：高端IT服务与咨询需求强。",
+        "驱动：跨境企业合规与迁移需求。",
+        "趋势：多云管理与安全托管增长。"
+      ]
+    },
+    {
+      "title": "Web3",
+      "bullets": [
+        "现状：监管明确，合规项目集中。",
+        "驱动：金融创新与跨境支付需求。",
+        "趋势：合规框架下的机构化应用扩展。"
+      ]
+    }
+  ],
+  "business": {
+    "topCards": 2,
+    "tableAfterIndex": 2,
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "经贸关系紧密，双边投资与人才流动活跃。",
+          "对外政策平衡，合规与安全审查严格。",
+          "整体地缘风险低，但敏感行业需审慎。"
+        ]
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "Smart Nation 与数字政府持续推进。",
+          "政府是重要需求方，公共云与数据治理需求稳定。",
+          "鼓励高端数字服务与区域总部经济。"
+        ]
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "PDPA 为核心隐私法规，跨境数据需满足保护标准。",
+          "金融与政府行业对合规与审计要求高。",
+          "数据中心扩建需满足能耗与可持续性规范。"
+        ]
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "政府机构：IMDA、GovTech、MAS。",
+          "协会与生态：SGTech、SCS。",
+          "高校与智库：NUS、NTU、SMU。",
+          "区域峰会频繁，国际生态资源集中。",
+          "影响力判断：政府导向强，合规与生态合作关键。"
+        ]
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "行业影响"
+      ],
+      "rows": [
+        [
+          "数据/隐私",
+          "PDPA",
+          "PDPC",
+          "2012/2020",
+          "数据处理与跨境合规",
+          "提高合规门槛"
+        ],
+        [
+          "网络安全",
+          "Cybersecurity Act",
+          "政府",
+          "2018",
+          "关键信息基础设施保护",
+          "安全投入上升"
+        ],
+        [
+          "数字化",
+          "Smart Nation",
+          "政府",
+          "持续",
+          "数字政府与产业升级",
+          "政企云需求提升"
+        ]
+      ]
+    }
+  },
+  "competitiveAnalysis": {
+    "marketStructure": "国际云高度集中，价格与服务竞争激烈，本地云以合规与托管补位。",
+    "entryBarriers": {
+      "level": "高",
+      "factors": [
+        "数据中心供给受限与成本高",
+        "市场规模有限导致回报周期长",
+        "客户对合规与SLA要求高"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "金融合规云",
+        "description": "提供监管审计与数据治理工具",
+        "difficulty": "难"
+      },
+      {
+        "area": "区域多云管理",
+        "description": "面向跨境总部客户提供多云编排",
+        "difficulty": "中"
+      }
+    ]
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "全球数据中心枢纽，但新增容量受能耗与审批限制",
+      "networkQuality": "5/5",
+      "powerReliability": "高",
+      "naturalDisasterRisk": "低"
+    },
+    "talentPool": {
+      "availability": "高",
+      "costLevel": "工程师成本高于亚洲平均",
+      "skillGaps": [
+        "AI/ML",
+        "云安全",
+        "大规模运营"
+      ],
+      "educationSystem": "高校与国际人才供给充足"
+    }
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "市场竞争",
+        "description": "AWS/Azure/GCP 价格与生态优势强",
+        "probability": "高",
+        "impact": "高",
+        "mitigation": "聚焦行业差异化与区域总部客户",
+        "owner": "区域负责人"
+      },
+      {
+        "category": "资源限制",
+        "description": "数据中心能耗与审批限制影响扩容",
+        "probability": "中",
+        "impact": "中",
+        "mitigation": "与IDC合作并提升能效",
+        "owner": "基础设施负责人"
+      }
+    ],
+    "overallRiskScore": 6
+  },
+  "sources": [
+    {
+      "title": "宏观与人口",
+      "links": [
+        {
+          "label": "FRED: GDP Singapore (2024)",
+          "url": "https://fred.stlouisfed.org/series/MKTGDPSGA646NWDB"
+        },
+        {
+          "label": "FRED: GDP per Capita Singapore (2024)",
+          "url": "https://fred.stlouisfed.org/series/PCAGDPSGA646NWDB"
+        },
+        {
+          "label": "FRED: Population Singapore (2024)",
+          "url": "https://fred.stlouisfed.org/series/POPTOTSGA647NWDB"
+        }
+      ]
+    },
+    {
+      "title": "互联网与人口结构",
+      "links": [
+        {
+          "label": "Datareportal Digital 2024 Singapore",
+          "url": "https://datareportal.com/reports/digital-2024-singapore"
+        }
+      ]
+    },
+    {
+      "title": "云市场规模",
+      "links": [
+        {
+          "label": "Statista Public Cloud Singapore 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/singapore"
+        },
+        {
+          "label": "Statista SaaS Singapore 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/software-as-a-service/singapore"
+        }
+      ]
+    },
+    {
+      "title": "云区与可用区",
+      "links": [
+        {
+          "label": "AWS Regions and AZs",
+          "url": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+        },
+        {
+          "label": "Azure Geographies (Regions list)",
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "label": "Azure Availability Zones (min 3 zones)",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-web-pubsub/concept-availability-zones"
+        },
+        {
+          "label": "Google Cloud Geography and Regions",
+          "url": "https://cloud.google.com/docs/geography-and-regions"
+        },
+        {
+          "label": "Alibaba Cloud Global Locations",
+          "url": "https://www.alibabacloud.com/global-locations"
+        },
+        {
+          "label": "AWS Singapore Region launch (2010-04-29)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2010/04/29/announcing-asia-pacific-singapore-region/"
+        },
+        {
+          "label": "Google Cloud Singapore Region open (2017-06-15)",
+          "url": "https://cloud.google.com/blog/products/gcp/google-cloud-platform-comes-to-singapore"
+        },
+        {
+          "label": "Alibaba Cloud to open Singapore data center (2015-08-19)",
+          "url": "https://www.alibabacloud.com/press-room/alibaba-cloud-to-open-singapore-data-center"
+        }
+      ]
+    },
+    {
+      "title": "数据与隐私",
+      "links": [
+        {
+          "label": "PDPA Singapore",
+          "url": "https://www.pdpc.gov.sg/Overview-of-PDPA/The-PDPA"
+        }
+      ]
+    }
+  ],
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  },
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  }
+}

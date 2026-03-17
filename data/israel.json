@@ -1,0 +1,677 @@
+{
+  "country": {
+    "name": "以色列",
+    "slug": "israel",
+    "region": "中东",
+    "official": "以色列国",
+    "languages": [
+      "希伯来语",
+      "阿拉伯语",
+      "英语"
+    ],
+    "timezone": "UTC+2（耶路撒冷）",
+    "currency": "ILS（新谢克尔）"
+  },
+  "hero": {
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。重点覆盖宏观环境、云市场与竞争格局、营商环境与合规要点。",
+    "updateFrequency": "更新频率：季度更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：2026-02-13（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：中"
+  },
+  "executiveSummary": {
+    "marketPriority": "P2",
+    "entryMode": "技术合作 + 合规托管",
+    "timeToMarket": "12-18个月",
+    "investmentRange": "$6-12M",
+    "keyOpportunities": [
+      "高科技与安全产业发达，对高性能算力与安全云需求强",
+      "企业级SaaS与数据平台成熟，AI/数据类产品接受度高",
+      "政府与公共部门数字化持续投入",
+      "区域性创新生态浓厚，适合技术合作与联合解决方案"
+    ],
+    "criticalRisks": [
+      "与美国安全合作紧密，敏感技术与供应链审查严格",
+      "劳动力与合规成本高，商业落地成本较高",
+      "本地与国际云竞争激烈，客户议价能力强",
+      "地缘冲突带来政策与经营不确定性"
+    ],
+    "competitivePosition": "AWS/Azure/GCP 形成高端市场格局，本地与区域厂商在政企与合规场景有优势。"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "US$0.58万亿",
+        "label": "GDP (2024)",
+        "trend": "↑",
+        "benchmark": "高收入经济体"
+      },
+      {
+        "value": "US$59,980",
+        "label": "人均 GDP (2024)",
+        "trend": "↑",
+        "benchmark": "全球领先"
+      },
+      {
+        "value": "937万",
+        "label": "人口 (2024)",
+        "trend": "↑",
+        "benchmark": "人口规模有限"
+      },
+      {
+        "value": "91.3%",
+        "label": "互联网普及率 (2025)",
+        "trend": "→",
+        "benchmark": "高互联网普及"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "议会制国家，政治议题与安全政策影响营商节奏。",
+          "政府强调国家安全与高科技产业竞争力。"
+        ],
+        "core": "核心判断：政策对高科技友好，但敏感领域合规与审查严格。"
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "以高科技与服务业为主，高价值产业集中。",
+          "创新驱动、资本活跃，但成本水平高。"
+        ],
+        "core": "核心判断：高端市场规模可观，但成本与竞争门槛高。"
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "高教育与创新文化，人才密度高。",
+          "企业对先进技术接受度高，对安全与合规要求严。"
+        ],
+        "core": "核心判断：适合高附加值与安全/AI能力输出。"
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "数字政府与创新生态成熟，云与AI需求集中。",
+          "国际云在本地已形成完整生态。"
+        ],
+        "core": "核心判断：技术成熟度高，适合深度合作与联合创新。"
+      }
+    ]
+  },
+  "cloudMarket": {
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "约 43.99 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "高算力与安全需求主导。",
+        "trend": "向AI算力与安全托管升级。",
+        "shape": "公有云与混合云并存。"
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "约 28.84 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "数据平台与AI开发工具需求高。",
+        "trend": "托管数据库与AI平台增长。",
+        "shape": "公有云为主。"
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "约 97.46 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "企业级SaaS成熟，安全与合规要求高。",
+        "trend": "垂直行业SaaS加速渗透。",
+        "shape": "公有云为主，监管行业偏混合。"
+      }
+    ],
+    "note": "备注：按 2025-12-10 法国央行/ECB 参考汇率折算，1 USD ≈ 7.06 CNY。IaaS/PaaS/SaaS 规模来自 Statista。",
+    "chart": {
+      "title": "云市场结构（2025E）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        43.99,
+        28.84,
+        97.46
+      ],
+      "valuePrecision": 2
+    },
+    "marketShare": {
+      "source": "Gartner 2024 Market Share (Worldwide). Local金额=各国2025E市场规模×2024全球份额",
+      "unit": "人民币亿元",
+      "fx": "按各国 cloudMarket.note 的汇率折算",
+      "valuePrecision": 2,
+      "categories": [
+        {
+          "title": "IaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Amazon",
+              "value": 16.6,
+              "local": false
+            },
+            {
+              "name": "Microsoft",
+              "value": 10.53,
+              "local": false
+            },
+            {
+              "name": "Google",
+              "value": 3.97,
+              "local": false
+            },
+            {
+              "name": "Alibaba Group",
+              "value": 3.19,
+              "local": false
+            },
+            {
+              "name": "Huawei",
+              "value": 1.81,
+              "local": false
+            }
+          ]
+        },
+        {
+          "title": "SaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Microsoft",
+              "value": 14.93,
+              "local": false
+            },
+            {
+              "name": "Salesforce",
+              "value": 10.07,
+              "local": false
+            },
+            {
+              "name": "SAP",
+              "value": 5.54,
+              "local": false
+            },
+            {
+              "name": "Oracle",
+              "value": 4.2,
+              "local": false
+            },
+            {
+              "name": "Workday",
+              "value": 3.4,
+              "local": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "厂商类型"
+    ],
+    "rows": [
+      [
+        "国际云：AWS",
+        "2023.08（Tel Aviv Region）",
+        "本地区域",
+        "3",
+        "产品与生态完整",
+        "互联网、AI",
+        "IaaS/PaaS 领导者",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Microsoft Azure",
+        "已上线（Israel Central）",
+        "本地区域",
+        "3+",
+        "企业级生态与混合云",
+        "政企、金融",
+        "企业级混合云",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Google Cloud",
+        "2022.10（Tel Aviv）",
+        "本地区域",
+        "3",
+        "数据与AI平台",
+        "数字原生、媒体",
+        "AI驱动",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Tencent Cloud",
+        "—",
+        "视国家而定/合作伙伴",
+        "—",
+        "游戏与社交生态、跨境服务能力",
+        "互联网、游戏、出海",
+        "跨境覆盖补充",
+        "国际云厂商"
+      ],
+      [
+        "本地云/IDC",
+        "长期运营",
+        "本地IDC",
+        "多城节点",
+        "合规与本地渠道",
+        "政府、金融",
+        "主权云/托管",
+        "本地云厂商"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "AWS",
+      "bullets": [
+        "区域：Israel (Tel Aviv) Region。",
+        "核心优势：生态与产品广度，安全认证成熟。",
+        "战略判断：高端客户首选基础设施。"
+      ]
+    },
+    {
+      "title": "Microsoft Azure",
+      "bullets": [
+        "区域：Israel Central。",
+        "核心优势：企业软件栈与混合云能力强。",
+        "战略判断：政企与传统行业优势明显。"
+      ]
+    },
+    {
+      "title": "Google Cloud",
+      "bullets": [
+        "区域：Tel Aviv Region。",
+        "核心优势：数据分析与AI平台。",
+        "战略判断：面向数据密集型行业具优势。"
+      ]
+    },
+    {
+      "title": "本地云/IDC",
+      "bullets": [
+        "发展历程：本地IDC与托管服务成熟。",
+        "核心优势：合规与本地渠道能力强。",
+        "战略判断：对政企与合规场景不可或缺。"
+      ],
+      "fullSpan": true
+    }
+  ],
+  "industries": [
+    {
+      "title": "网络安全",
+      "bullets": [
+        "现状：全球领先的安全产业集群。",
+        "驱动：国家安全与企业合规需求。",
+        "趋势：安全SaaS与托管安全增长。"
+      ]
+    },
+    {
+      "title": "金融科技",
+      "bullets": [
+        "现状：金融创新活跃。",
+        "驱动：高数字化水平与资本活跃。",
+        "趋势：合规托管与数据平台需求增加。"
+      ]
+    },
+    {
+      "title": "医疗与生命科学",
+      "bullets": [
+        "现状：数字医疗与科研投入高。",
+        "驱动：数据密集型科研。",
+        "趋势：合规数据平台与AI应用。"
+      ]
+    },
+    {
+      "title": "企业SaaS",
+      "bullets": [
+        "现状：企业SaaS成熟。",
+        "驱动：高支付能力与效率要求。",
+        "趋势：垂直行业SaaS增长。"
+      ]
+    },
+    {
+      "title": "AI与数据平台",
+      "bullets": [
+        "现状：AI创业密集。",
+        "驱动：高算力与数据平台需求。",
+        "趋势：大模型与数据治理投入提升。"
+      ]
+    },
+    {
+      "title": "公共部门",
+      "bullets": [
+        "现状：数字政府推进中。",
+        "驱动：政府服务效率提升。",
+        "趋势：政务云与安全合规采购增加。"
+      ]
+    }
+  ],
+  "business": {
+    "topCards": 2,
+    "tableAfterIndex": 2,
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "与美国安全合作紧密，敏感技术审查严格。",
+          "中国企业在高敏感行业准入受限。",
+          "更适合以技术合作与联合解决方案切入。"
+        ]
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "Digital Israel 计划推动数字政府与创新应用。",
+          "高科技产业政策支持云与AI投资。"
+        ]
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "《Protection of Privacy Law》与隐私监管体系成熟。",
+          "关键行业强调数据保护与安全合规。"
+        ]
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "监管机构：Privacy Protection Authority (PPA)。",
+          "创新机构：Israel Innovation Authority。",
+          "本地安全与软件产业链完整。"
+        ]
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "行业影响"
+      ],
+      "rows": [
+        [
+          "数据/隐私",
+          "Protection of Privacy Law",
+          "政府",
+          "1981",
+          "个人数据保护",
+          "高合规门槛"
+        ],
+        [
+          "数字政府",
+          "Digital Israel",
+          "政府",
+          "—",
+          "数字政府与创新项目",
+          "政务云需求增长"
+        ]
+      ]
+    }
+  },
+  "competitiveAnalysis": {
+    "marketStructure": "高端市场集中度高，国际云三巨头占据主导地位。",
+    "entryBarriers": {
+      "level": "高",
+      "factors": [
+        "安全与合规要求高",
+        "成本水平高",
+        "客户对品牌与认证依赖强"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "安全云",
+        "description": "面向安全与合规要求高的行业提供托管安全方案",
+        "difficulty": "难"
+      },
+      {
+        "area": "AI平台",
+        "description": "提供高性能算力与AI开发工具",
+        "difficulty": "中"
+      }
+    ],
+    "partnershipLandscape": [
+      {
+        "partnerType": "系统集成商",
+        "keyPlayers": [
+          "Matrix",
+          "Bynet"
+        ],
+        "importance": "中"
+      },
+      {
+        "partnerType": "本地IDC",
+        "keyPlayers": [
+          "MedOne",
+          "Bezeq"
+        ],
+        "importance": "高"
+      }
+    ]
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "本地IDC成熟，城市集中度高",
+      "networkQuality": "5/5",
+      "powerReliability": "高",
+      "naturalDisasterRisk": "低"
+    },
+    "talentPool": {
+      "availability": "高",
+      "costLevel": "高",
+      "skillGaps": [
+        "大规模云运维",
+        "安全合规"
+      ],
+      "educationSystem": "高等教育与研发投入高"
+    },
+    "ecosystem": {
+      "govRelations": "中",
+      "associations": [
+        "IATI",
+        "Israel Export Institute"
+      ],
+      "events": [
+        "Cybertech",
+        "Israel Innovation Summit"
+      ],
+      "mediaChannels": [
+        "Calcalist",
+        "Globes"
+      ]
+    },
+    "localPartners": [
+      {
+        "name": "MedOne",
+        "type": "IDC",
+        "capabilities": "数据中心与托管服务",
+        "coverage": "全国"
+      }
+    ]
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "地缘政治",
+        "description": "地区冲突带来经营与合规不确定性",
+        "probability": "中",
+        "impact": "高",
+        "mitigation": "风险评估与合规预案",
+        "owner": "CEO"
+      },
+      {
+        "category": "合规监管",
+        "description": "安全与隐私合规门槛高",
+        "probability": "高",
+        "impact": "高",
+        "mitigation": "安全认证与本地合规团队",
+        "owner": "合规负责人"
+      },
+      {
+        "category": "成本压力",
+        "description": "人才与运营成本高",
+        "probability": "高",
+        "impact": "中",
+        "mitigation": "聚焦高附加值业务",
+        "owner": "财务负责人"
+      },
+      {
+        "category": "市场竞争",
+        "description": "国际云竞争激烈",
+        "probability": "高",
+        "impact": "中",
+        "mitigation": "差异化产品与合作模式",
+        "owner": "销售负责人"
+      }
+    ],
+    "overallRiskScore": 7
+  },
+  "sources": [
+    {
+      "title": "宏观与互联网",
+      "links": [
+        {
+          "label": "TheGlobalEconomy: Israel GDP 2024",
+          "url": "https://www.theglobaleconomy.com/Israel/GDP_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: Israel GDP per Capita 2024",
+          "url": "https://www.theglobaleconomy.com/Israel/GDP_per_capita_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: Israel Population 2024",
+          "url": "https://www.theglobaleconomy.com/Israel/Population/"
+        },
+        {
+          "label": "Datareportal Digital 2026 Israel",
+          "url": "https://datareportal.com/reports/digital-2026-israel"
+        }
+      ]
+    },
+    {
+      "title": "云市场规模与方法",
+      "links": [
+        {
+          "label": "Statista Public Cloud Israel 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/israel"
+        },
+        {
+          "label": "Statista IaaS Israel 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/infrastructure-as-a-service/israel"
+        },
+        {
+          "label": "Statista PaaS Israel 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/platform-as-a-service/israel"
+        },
+        {
+          "label": "Statista SaaS Israel 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/software-as-a-service/israel"
+        },
+        {
+          "label": "Banque de France: ECB FX Rates 2025-12-10 (USD/CNY via EUR)",
+          "url": "https://www.banque-france.fr/en/statistics/exchange-rates/euro-foreign-exchange-reference-rates"
+        }
+      ]
+    },
+    {
+      "title": "政策与合规",
+      "links": [
+        {
+          "label": "Protection of Privacy Law (Israel Ministry of Justice)",
+          "url": "https://www.gov.il/en/departments/legalInfo/privacy_protection_law"
+        },
+        {
+          "label": "Digital Israel Initiative",
+          "url": "https://www.gov.il/en/departments/digital_israel/govil-landing-page"
+        }
+      ]
+    },
+    {
+      "title": "云基础设施",
+      "links": [
+        {
+          "label": "AWS Global Infrastructure Regions",
+          "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+        },
+        {
+          "label": "Microsoft Azure Global Infrastructure",
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "label": "Google Cloud Locations",
+          "url": "https://cloud.google.com/about/locations"
+        },
+        {
+          "label": "AWS Tel Aviv Region launch (2023-08-01)",
+          "url": "https://press.aboutamazon.com/2023/8/aws-launches-infrastructure-region-in-israel"
+        },
+        {
+          "label": "Google Cloud Tel Aviv Region open (2022-10-19)",
+          "url": "https://cloud.google.com/blog/products/infrastructure/new-google-cloud-region-in-israel-is-now-open"
+        }
+      ]
+    },
+    {
+      "title": "本地云与IDC",
+      "links": [
+        {
+          "label": "MedOne Data Centers",
+          "url": "https://www.medone.com/"
+        },
+        {
+          "label": "Bezeq International",
+          "url": "https://www.bezeqint.net/"
+        }
+      ]
+    }
+  ],
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  },
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  }
+}

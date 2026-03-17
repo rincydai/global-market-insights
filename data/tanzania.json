@@ -1,0 +1,659 @@
+{
+  "country": {
+    "name": "坦桑尼亚",
+    "slug": "tanzania",
+    "region": "东非",
+    "official": "坦桑尼亚联合共和国",
+    "languages": [
+      "斯瓦希里语",
+      "英语"
+    ],
+    "timezone": "UTC+3（达累斯萨拉姆）",
+    "currency": "TZS（坦桑尼亚先令）"
+  },
+  "hero": {
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。重点覆盖宏观环境、云市场与竞争格局、营商环境与合规要点。",
+    "updateFrequency": "更新频率：季度更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：2026-02-13（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：中"
+  },
+  "executiveSummary": {
+    "marketPriority": "P3",
+    "entryMode": "渠道合作 + 托管服务",
+    "timeToMarket": "9-18个月",
+    "investmentRange": "$2-6M",
+    "keyOpportunities": [
+      "政府与公共服务数字化需求上升",
+      "电信与移动支付推动数据平台需求",
+      "农业与物流数字化应用空间大",
+      "中小企业上云处于早期阶段"
+    ],
+    "criticalRisks": [
+      "基础设施与电力稳定性不足",
+      "市场规模有限，回报周期长",
+      "数据合规与审批流程不确定",
+      "价格敏感度高"
+    ],
+    "competitivePosition": "本地IDC与电信云主导，国际云主要通过跨境服务覆盖。"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "US$0.08万亿",
+        "label": "GDP (2024)",
+        "trend": "↑",
+        "benchmark": "—"
+      },
+      {
+        "value": "US$1,186",
+        "label": "人均 GDP (2024)",
+        "trend": "→",
+        "benchmark": "—"
+      },
+      {
+        "value": "6856万",
+        "label": "人口 (2024)",
+        "trend": "↑",
+        "benchmark": "—"
+      },
+      {
+        "value": "29.1%",
+        "label": "互联网普及率 (2025)",
+        "trend": "↑",
+        "benchmark": "—"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "政策方向支持数字化与基础设施建设。",
+          "行政效率与执行存在差异。"
+        ],
+        "core": "核心判断：政策支持方向明确，但执行效率需关注。"
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "农业与服务业为主，工业化水平有限。",
+          "经济增长潜力大，但基础设施约束明显。"
+        ],
+        "core": "核心判断：市场处于早期，适合轻资产与合作模式。"
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "移动互联网普及率提升中。",
+          "数字支付与普惠金融需求增长。"
+        ],
+        "core": "核心判断：数字化需求增长，但支付能力有限。"
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "本地IDC与电信云逐步建设。",
+          "国际云以邻近区域覆盖为主。"
+        ],
+        "core": "核心判断：基础设施逐步改善，需依赖本地合作。"
+      }
+    ]
+  },
+  "cloudMarket": {
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "约 5.99 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "企业级需求与数字化升级驱动。",
+        "trend": "向混合云与合规托管演进。",
+        "shape": "公有云为主，关键行业偏混合。"
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "约 4.4 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "数据平台与云原生需求上升。",
+        "trend": "从 IaaS 向数据/AI平台迁移。",
+        "shape": "公有云为主。"
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "约 4.78 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "企业协同与行业SaaS渗透提升。",
+        "trend": "合规托管与行业SaaS增长。",
+        "shape": "公有云 + 托管并存。"
+      }
+    ],
+    "note": "按 2025-12-10 法国央行/ECB 参考汇率折算，1 USD ≈ 7.06 CNY。IaaS/PaaS/SaaS 来自 Statista 各细分页面。",
+    "chart": {
+      "title": "云市场结构（2025E）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        5.99,
+        4.4,
+        4.78
+      ],
+      "valuePrecision": 2
+    },
+    "marketShare": {
+      "source": "Gartner 2024 Market Share (Worldwide). Local金额=各国2025E市场规模×2024全球份额",
+      "unit": "人民币亿元",
+      "fx": "按各国 cloudMarket.note 的汇率折算",
+      "valuePrecision": 2,
+      "categories": [
+        {
+          "title": "IaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Amazon",
+              "value": 2.26,
+              "local": false
+            },
+            {
+              "name": "Microsoft",
+              "value": 1.43,
+              "local": false
+            },
+            {
+              "name": "Google",
+              "value": 0.54,
+              "local": false
+            },
+            {
+              "name": "Alibaba Group",
+              "value": 0.43,
+              "local": false
+            },
+            {
+              "name": "Huawei",
+              "value": 0.25,
+              "local": false
+            }
+          ]
+        },
+        {
+          "title": "SaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Microsoft",
+              "value": 0.73,
+              "local": false
+            },
+            {
+              "name": "Salesforce",
+              "value": 0.49,
+              "local": false
+            },
+            {
+              "name": "SAP",
+              "value": 0.27,
+              "local": false
+            },
+            {
+              "name": "Oracle",
+              "value": 0.21,
+              "local": false
+            },
+            {
+              "name": "Workday",
+              "value": 0.17,
+              "local": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "厂商类型"
+    ],
+    "rows": [
+      [
+        "国际云：AWS",
+        "—",
+        "无本地区域（邻近南非/欧洲）",
+        "—",
+        "生态与产品广度",
+        "跨境企业",
+        "区域覆盖",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Microsoft Azure",
+        "—",
+        "无本地区域（邻近南非/欧洲）",
+        "—",
+        "企业级生态",
+        "政企、金融",
+        "混合云",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Google Cloud",
+        "—",
+        "无本地区域（邻近南非）",
+        "—",
+        "数据与AI平台",
+        "互联网、媒体",
+        "AI驱动",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Tencent Cloud",
+        "—",
+        "视国家而定/合作伙伴",
+        "—",
+        "游戏与社交生态、跨境服务能力",
+        "互联网、游戏、出海",
+        "跨境覆盖补充",
+        "国际云厂商"
+      ],
+      [
+        "本地云/IDC",
+        "长期运营",
+        "本地IDC",
+        "多城节点",
+        "合规托管与网络资源",
+        "政府、金融、SME",
+        "托管/主权云",
+        "本地云厂商"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "AWS",
+      "bullets": [
+        "区域：无本地Region，依托邻近区域提供服务。",
+        "核心优势：产品生态完整。",
+        "战略判断：通过本地合作满足合规需求。"
+      ]
+    },
+    {
+      "title": "Microsoft Azure",
+      "bullets": [
+        "区域：无本地Region。",
+        "核心优势：企业生态与混合云能力。",
+        "战略判断：政企与金融客户潜力大。"
+      ]
+    },
+    {
+      "title": "Google Cloud",
+      "bullets": [
+        "区域：无本地Region。",
+        "核心优势：数据分析与AI平台。",
+        "战略判断：互联网与内容平台适配度高。"
+      ]
+    },
+    {
+      "title": "本地云/IDC",
+      "bullets": [
+        "发展历程：电信与IDC生态成长中。",
+        "核心优势：本地合规与渠道资源。",
+        "战略判断：政企与托管市场关键合作伙伴。"
+      ],
+      "fullSpan": true
+    }
+  ],
+  "industries": [
+    {
+      "title": "政府与公共服务",
+      "bullets": [
+        "现状：电子政务建设中。",
+        "驱动：公共服务数字化。",
+        "趋势：政务云需求增长。"
+      ]
+    },
+    {
+      "title": "电信与通信",
+      "bullets": [
+        "现状：电信运营商主导数字基础设施。",
+        "驱动：移动互联网普及。",
+        "趋势：云化与数据平台需求上升。"
+      ]
+    },
+    {
+      "title": "金融普惠",
+      "bullets": [
+        "现状：移动支付扩张。",
+        "驱动：普惠金融政策。",
+        "趋势：合规托管与风控平台需求增长。"
+      ]
+    },
+    {
+      "title": "农业",
+      "bullets": [
+        "现状：农业占比高。",
+        "驱动：供应链数字化。",
+        "趋势：IoT与数据分析应用增加。"
+      ]
+    },
+    {
+      "title": "物流与交通",
+      "bullets": [
+        "现状：港口与物流需求增长。",
+        "驱动：跨境贸易。",
+        "趋势：可视化与风控平台。"
+      ]
+    },
+    {
+      "title": "SME SaaS",
+      "bullets": [
+        "现状：SaaS渗透低。",
+        "驱动：降本增效需求。",
+        "趋势：低价订阅与本地化服务。"
+      ]
+    }
+  ],
+  "business": {
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "基础设施与经贸合作持续。",
+          "需关注项目审批与合规要求。"
+        ]
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "国家ICT政策推动数字基础设施建设。",
+          "政府数字化项目持续推进。"
+        ]
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "Personal Data Protection Act 2022 建立数据保护框架。",
+          "跨境数据处理需要合规评估。"
+        ]
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "电信运营商与本地IDC是主要合作伙伴。",
+          "行业生态仍在成长阶段。"
+        ]
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "行业影响"
+      ],
+      "rows": [
+        [
+          "数据/隐私",
+          "Personal Data Protection Act",
+          "政府",
+          "2022",
+          "个人数据保护与合规要求",
+          "合规门槛提高"
+        ],
+        [
+          "数字化",
+          "National ICT Policy",
+          "政府",
+          "2016",
+          "ICT基础设施与数字化方向",
+          "政企IT预算上行"
+        ]
+      ]
+    }
+  },
+  "competitiveAnalysis": {
+    "marketStructure": "国际云与本地云并存，政企市场本地资源优势明显。",
+    "entryBarriers": {
+      "level": "中",
+      "factors": [
+        "数据合规要求",
+        "本地渠道与政府关系",
+        "基础设施与成本约束"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "合规托管云",
+        "description": "提供数据驻留与合规审计支持",
+        "difficulty": "难"
+      },
+      {
+        "area": "行业SaaS",
+        "description": "提供本地化行业解决方案",
+        "difficulty": "中"
+      },
+      {
+        "area": "中小企业方案",
+        "description": "低价订阅与轻量化产品",
+        "difficulty": "易"
+      }
+    ],
+    "partnershipLandscape": [
+      {
+        "partnerType": "系统集成商",
+        "keyPlayers": [
+          "本地SI",
+          "国际咨询公司"
+        ],
+        "importance": "高"
+      },
+      {
+        "partnerType": "IDC/电信运营商",
+        "keyPlayers": [
+          "本地IDC",
+          "电信运营商"
+        ],
+        "importance": "高"
+      },
+      {
+        "partnerType": "ISV生态",
+        "keyPlayers": [
+          "本地ISV",
+          "全球SaaS"
+        ],
+        "importance": "中"
+      }
+    ]
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "达累斯萨拉姆为主",
+      "networkQuality": "2/5",
+      "powerReliability": "中",
+      "naturalDisasterRisk": "中"
+    },
+    "talentPool": {
+      "availability": "中",
+      "costLevel": "中",
+      "skillGaps": [
+        "云原生架构",
+        "安全合规"
+      ],
+      "educationSystem": "需结合本地培训与合作伙伴"
+    },
+    "ecosystem": {
+      "govRelations": "高",
+      "associations": [
+        "行业协会",
+        "商会"
+      ],
+      "events": [
+        "本地数字化大会",
+        "云与数据中心峰会"
+      ],
+      "mediaChannels": [
+        "本地科技媒体"
+      ]
+    },
+    "localPartners": [
+      {
+        "name": "本地IDC/电信运营商",
+        "type": "基础设施",
+        "capabilities": "托管与网络资源",
+        "coverage": "全国/主要城市"
+      }
+    ]
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "合规监管",
+        "description": "数据保护与跨境合规要求提高",
+        "probability": "中",
+        "impact": "高",
+        "mitigation": "本地合规团队与审计",
+        "owner": "合规负责人"
+      },
+      {
+        "category": "市场竞争",
+        "description": "国际云竞争激烈，价格压力大",
+        "probability": "高",
+        "impact": "中",
+        "mitigation": "差异化行业方案",
+        "owner": "销售负责人"
+      },
+      {
+        "category": "基础设施",
+        "description": "基础设施稳定性影响SLA",
+        "probability": "中",
+        "impact": "中",
+        "mitigation": "多地域灾备与托管合作",
+        "owner": "技术负责人"
+      },
+      {
+        "category": "成本压力",
+        "description": "人力与合规成本上升",
+        "probability": "中",
+        "impact": "中",
+        "mitigation": "优化成本结构与本地合作",
+        "owner": "财务负责人"
+      }
+    ],
+    "overallRiskScore": 6
+  },
+  "sources": [
+    {
+      "title": "宏观与互联网",
+      "links": [
+        {
+          "label": "TheGlobalEconomy: Tanzania GDP 2024",
+          "url": "https://www.theglobaleconomy.com/Tanzania/GDP_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: Tanzania GDP per Capita 2024",
+          "url": "https://www.theglobaleconomy.com/Tanzania/GDP_per_capita_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: Tanzania Population 2024",
+          "url": "https://www.theglobaleconomy.com/Tanzania/"
+        },
+        {
+          "label": "Datareportal Digital 2026 Tanzania",
+          "url": "https://datareportal.com/reports/digital-2026-tanzania"
+        }
+      ]
+    },
+    {
+      "title": "云市场规模与方法",
+      "links": [
+        {
+          "label": "Statista IaaS Tanzania 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/infrastructure-as-a-service/tanzania"
+        },
+        {
+          "label": "Statista PaaS Tanzania 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/platform-as-a-service/tanzania"
+        },
+        {
+          "label": "Statista SaaS Tanzania 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/software-as-a-service/tanzania"
+        },
+        {
+          "label": "Banque de France: ECB FX Rates 2025-12-10",
+          "url": "https://www.banque-france.fr/en/statistics/exchange-rates/euro-foreign-exchange-reference-rates"
+        }
+      ]
+    },
+    {
+      "title": "政策与合规",
+      "links": [
+        {
+          "label": "Personal Data Protection Act 2022 (Tanzania)",
+          "url": "https://www.mcdgc.go.tz/index.php/en/policy-and-legislation/acts/298-the-personal-data-protection-act-2022"
+        },
+        {
+          "label": "Tanzania National ICT Policy 2016",
+          "url": "https://www.digitalpolicyvault.africa/documents/784/tanzania-2016-national-ict-policy.pdf"
+        }
+      ]
+    },
+    {
+      "title": "云基础设施",
+      "links": [
+        {
+          "label": "AWS Regions and AZs",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html"
+        },
+        {
+          "label": "Microsoft Azure Geographies",
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "label": "Google Cloud Regions",
+          "url": "https://cloud.google.com/compute/docs/regions-zones"
+        }
+      ]
+    }
+  ],
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  },
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  }
+}

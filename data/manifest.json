@@ -1,0 +1,73 @@
+{
+  "default": "indonesia",
+  "countries": [
+    {
+      "name": "印尼",
+      "slug": "indonesia"
+    },
+    {
+      "name": "沙特",
+      "slug": "saudi-arabia"
+    },
+    {
+      "name": "新加坡",
+      "slug": "singapore"
+    },
+    {
+      "name": "日本",
+      "slug": "japan"
+    },
+    {
+      "name": "德国",
+      "slug": "germany"
+    },
+    {
+      "name": "美国",
+      "slug": "usa"
+    },
+    {
+      "name": "泰国",
+      "slug": "thailand"
+    },
+    {
+      "name": "越南",
+      "slug": "vietnam"
+    },
+    {
+      "name": "菲律宾",
+      "slug": "philippines"
+    },
+    {
+      "name": "以色列",
+      "slug": "israel"
+    },
+    {
+      "name": "阿联酋",
+      "slug": "united-arab-emirates"
+    },
+    {
+      "name": "巴西",
+      "slug": "brazil"
+    },
+    {
+      "name": "英国",
+      "slug": "united-kingdom"
+    },
+    {
+      "name": "韩国",
+      "slug": "south-korea"
+    },
+    {
+      "name": "坦桑尼亚",
+      "slug": "tanzania"
+    },
+    {
+      "name": "肯尼亚",
+      "slug": "kenya"
+    },
+    {
+      "name": "南非",
+      "slug": "south-africa"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>全球市场洞察扫描</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="page">
+    <header>
+      <div class="hero fade-in">
+        <div>
+          <div class="tag" id="tag">全球市场洞察扫描</div>
+          <h1 id="title">全球市场洞察扫描</h1>
+          <p id="subtitle">面向中国大型科技公司与云计算厂商的战略情报版一页式报告。</p>
+        </div>
+        <div class="meta">
+          <div class="country-select">
+            <label for="countrySelect">国家选择</label>
+            <select id="countrySelect"></select>
+          </div>
+          <button class="print-button" id="printButton" type="button">导出 PDF</button>
+          <span id="usage">用途：高层战略决策 / 出海评估 / 投委会参考</span>
+          <span id="version">版本：</span>
+          <span id="scope">范围：</span>
+          <span id="readingTip">建议阅读方式：</span>
+        </div>
+      </div>
+    </header>
+
+    <nav>
+      <div class="nav-bar fade-in" id="navBar"></div>
+    </nav>
+
+    <main id="content"></main>
+  </div>
+
+  <button class="scroll-top" id="scrollTopButton" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"></path>
+    </svg>
+  </button>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

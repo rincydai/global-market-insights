@@ -1,0 +1,2364 @@
+{
+  "country": {
+    "name": "美国",
+    "slug": "usa",
+    "region": "北美",
+    "official": "美利坚合众国",
+    "languages": [
+      "英语",
+      "西班牙语"
+    ],
+    "timezone": "UTC-5 到 UTC-8",
+    "currency": "USD (美元)"
+  },
+  "hero": {
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。重点覆盖宏观环境、云市场与竞争格局、营商环境与合规要点。",
+    "updateFrequency": "更新频率：季度更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：2026-02-10（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：中"
+  },
+  "executiveSummary": {
+    "marketPriority": "P3",
+    "entryMode": "生态合作 + 非敏感行业切入",
+    "timeToMarket": "18-36个月",
+    "investmentRange": "$20-50M",
+    "keyOpportunities": [
+      "全球最大云市场，AI算力与企业现代化需求强",
+      "政企与大型企业云采购规模巨大",
+      "高价值行业（医疗、媒体、金融）长期增长"
+    ],
+    "criticalRisks": [
+      "地缘与安全审查风险高，准入门槛极高",
+      "AWS/Azure/GCP 绝对主导，竞争强度最高",
+      "合规体系复杂，州级隐私法规差异大"
+    ],
+    "competitivePosition": "本土云巨头高度垄断，外资云进入难度极高。"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "US$27.4万亿",
+        "label": "GDP (2024E)",
+        "trend": "→",
+        "benchmark": "全球第一"
+      },
+      {
+        "value": "US$82,000",
+        "label": "人均 GDP (2024E)",
+        "trend": "→",
+        "benchmark": "高收入经济体"
+      },
+      {
+        "value": "3.34亿",
+        "label": "人口 (2024E)",
+        "trend": "↑",
+        "benchmark": "全球第三"
+      },
+      {
+        "value": "92%",
+        "label": "互联网普及率 (2026)",
+        "trend": "→",
+        "benchmark": "高水平"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "阶段演进：两党制下政策周期性摆动明显。",
+          "当前格局：产业安全与科技竞争导向增强，外资审查趋严。"
+        ],
+        "core": "核心判断：政治稳定但政策波动性高，对外资科技企业审查严格。"
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "增长特征：成熟经济体但创新驱动强。",
+          "结构特征：服务业占主导，科技与金融权重高。",
+          "金融与汇率：美元强势周期影响全球资本流动。"
+        ],
+        "core": "核心判断：市场体量巨大，但竞争与合规成本极高。"
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "人口结构：多元化人口与高移民比例。",
+          "商业文化：制度与合同驱动，诉讼风险高。"
+        ],
+        "core": "核心判断：商业环境成熟但法律与合规成本高。"
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "硬科技：半导体、AI与先进制造优势显著。",
+          "软科技：云与AI生态全球领先，政府与企业持续投入。",
+          "基础设施：多区域数据中心与网络覆盖完备。"
+        ],
+        "core": "核心判断：技术生态最强，但本土竞争与监管门槛最高。"
+      }
+    ]
+  },
+  "cloudMarket": {
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "约 7099.4 亿元人民币（2025E）",
+        "cagr": "约 15.08%（2025-2030）",
+        "features": "超大规模企业与政府需求为主。",
+        "trend": "多云与主权云并行，安全与合规要求高。",
+        "shape": "公有云主导，混合云稳定增长。"
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "约 9415.0 亿元人民币（2025E）",
+        "cagr": "约 15.08%（公共云整体增速参考）",
+        "features": "开发者平台与数据/AI平台需求强。",
+        "trend": "从 IaaS 向 AI/数据平台迁移。",
+        "shape": "公有云为主。"
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "约 15525.3 亿元人民币（2025E）",
+        "cagr": "约 15.08%（公共云整体增速参考）",
+        "features": "SaaS 渗透率最高，行业SaaS成熟。",
+        "trend": "合规与数据治理需求上升。",
+        "shape": "公有云主导。"
+      }
+    ],
+    "note": "备注：金额按 1 USD = 7.0 CNY 估算；PaaS 为公共云总量减 IaaS/SaaS 推算。",
+    "chart": {
+      "title": "云市场结构（2025E）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        7099.4,
+        9415.0,
+        15525.3
+      ],
+      "valuePrecision": 1
+    },
+    "marketShare": {
+      "source": "Gartner 2024 Market Share (Worldwide). Local金额=各国2025E市场规模×2024全球份额",
+      "unit": "人民币亿元",
+      "fx": "按各国 cloudMarket.note 的汇率折算",
+      "valuePrecision": 2,
+      "categories": [
+        {
+          "title": "IaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Amazon",
+              "value": 2678.68,
+              "local": true
+            },
+            {
+              "name": "Microsoft",
+              "value": 1698.82,
+              "local": true
+            },
+            {
+              "name": "Google",
+              "value": 641.49,
+              "local": true
+            },
+            {
+              "name": "Alibaba Group",
+              "value": 514.4,
+              "local": false
+            },
+            {
+              "name": "Huawei",
+              "value": 292.74,
+              "local": false
+            }
+          ]
+        },
+        {
+          "title": "SaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Microsoft",
+              "value": 2378.41,
+              "local": true
+            },
+            {
+              "name": "Salesforce",
+              "value": 1604.74,
+              "local": true
+            },
+            {
+              "name": "SAP",
+              "value": 882.04,
+              "local": false
+            },
+            {
+              "name": "Oracle",
+              "value": 669.82,
+              "local": true
+            },
+            {
+              "name": "Workday",
+              "value": 541.69,
+              "local": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "厂商类型"
+    ],
+    "rows": [
+      [
+        "国际云：AWS",
+        "2006（US East）",
+        "US East / US West",
+        "6+",
+        "生态与规模优势",
+        "政府、金融、科技",
+        "市场绝对领导者",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Microsoft Azure",
+        "长期运营",
+        "East US / West US",
+        "3 (Zone-enabled最小值)",
+        "企业级生态与混合云",
+        "政企、金融、制造",
+        "企业级混合云",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Google Cloud",
+        "长期运营",
+        "us-central1 等",
+        "3+",
+        "数据与AI平台",
+        "媒体、互联网",
+        "AI与数据驱动",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Alibaba Cloud",
+        "2015.03（Silicon Valley）",
+        "US (Virginia/Silicon Valley)",
+        "2",
+        "成本与中国生态",
+        "跨境电商",
+        "区域补充",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Tencent Cloud",
+        "—",
+        "视国家而定/合作伙伴",
+        "—",
+        "游戏与社交生态、跨境服务能力",
+        "互联网、游戏、出海",
+        "跨境覆盖补充",
+        "国际云厂商"
+      ],
+      [
+        "本地云厂商",
+        "长期",
+        "多区域",
+        "3+",
+        "本土生态与合规",
+        "政府、企业",
+        "主权云/托管",
+        "本地云厂商"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "AWS",
+      "bullets": [
+        "发展历程：美国最早的大规模云服务商。",
+        "区域：US East (N. Virginia) / US West (Oregon)。",
+        "可用区：6+（核心区域）。",
+        "核心优势：产品深度与生态领先。",
+        "战略判断：市场主导地位稳固。"
+      ]
+    },
+    {
+      "title": "Microsoft Azure",
+      "bullets": [
+        "发展历程：覆盖全美区域，深耕政企。",
+        "区域：East US / West US 2。",
+        "可用区：3（Zone-enabled最小值）。",
+        "核心优势：企业软件生态与混合云。",
+        "战略判断：政企与传统行业强势。"
+      ]
+    },
+    {
+      "title": "Google Cloud",
+      "bullets": [
+        "发展历程：美国本土多区域布局。",
+        "区域：us-central1 等。",
+        "可用区：3+。",
+        "核心优势：数据分析与AI平台。",
+        "战略判断：AI驱动行业优势明显。"
+      ]
+    },
+    {
+      "title": "Alibaba Cloud",
+      "bullets": [
+        "发展历程：在美设立 Virginia 与 Silicon Valley 区域。",
+        "区域：US (Virginia/Silicon Valley)。",
+        "可用区：2。",
+        "核心优势：成本与中国生态。",
+        "战略判断：主要服务跨境与中国客户。"
+      ]
+    },
+    {
+      "title": "本地云（Oracle/IBM 等）",
+      "bullets": [
+        "发展历程：传统企业级厂商向云转型。",
+        "区域：美国多区域。",
+        "可用区：3+。",
+        "核心优势：企业客户与合规体系。",
+        "战略判断：政企与行业云竞争者。"
+      ],
+      "fullSpan": true
+    }
+  ],
+  "industries": [
+    {
+      "title": "游戏",
+      "bullets": [
+        "现状：全球最大游戏市场之一。",
+        "驱动：高消费力与内容生态。",
+        "趋势：云游戏与全球多区域部署需求提升。"
+      ]
+    },
+    {
+      "title": "社交娱乐",
+      "bullets": [
+        "现状：全球社交与内容平台集中。",
+        "驱动：广告与订阅收入增长。",
+        "趋势：合规与数据治理要求提高。"
+      ]
+    },
+    {
+      "title": "电商与生活服务",
+      "bullets": [
+        "现状：电商渗透率高，平台化明显。",
+        "驱动：物流与支付体系成熟。",
+        "趋势：AI运营与供应链优化。"
+      ]
+    },
+    {
+      "title": "通用 SaaS",
+      "bullets": [
+        "现状：SaaS 最成熟市场，行业细分完善。",
+        "驱动：企业数字化升级与AI应用。",
+        "趋势：合规与数据治理产品增长。"
+      ]
+    },
+    {
+      "title": "技术服务",
+      "bullets": [
+        "现状：IT服务与云迁移需求巨大。",
+        "驱动：大型企业云现代化。",
+        "趋势：多云治理与安全托管增长。"
+      ]
+    },
+    {
+      "title": "Web3",
+      "bullets": [
+        "现状：金融与区块链应用活跃。",
+        "驱动：资本市场与科技创新生态。",
+        "趋势：监管趋严但机构化应用增加。"
+      ]
+    }
+  ],
+  "business": {
+    "topCards": 2,
+    "tableAfterIndex": 2,
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "中美科技竞争加剧，安全审查严格。",
+          "CFIUS 与出口管制对投资与业务限制大。",
+          "地缘风险高，需谨慎评估。"
+        ]
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "政府数字化与云采购规模大。",
+          "AI 与网络安全政策持续收紧。",
+          "政府是重要需求方，但准入壁垒高。"
+        ]
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "隐私法规以州法为主（如CCPA/CPRA）。",
+          "行业监管（金融、医疗、政府）复杂。",
+          "安全合规要求高（FedRAMP等）。"
+        ]
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "政府机构：NIST、GSA。",
+          "协会：U.S. Chamber、ITIC。",
+          "高校与智库：MIT、Stanford。",
+          "影响力判断：本土生态强，外资进入门槛高。"
+        ]
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "行业影响"
+      ],
+      "rows": [
+        [
+          "云安全",
+          "FedRAMP",
+          "政府",
+          "持续",
+          "云服务安全认证",
+          "准入门槛高"
+        ],
+        [
+          "数据隐私",
+          "CCPA/CPRA",
+          "加州政府",
+          "2018/2023",
+          "消费者隐私权",
+          "合规成本上升"
+        ],
+        [
+          "AI监管",
+          "AI行政令与框架",
+          "政府",
+          "2023-",
+          "AI安全与透明度",
+          "监管趋严"
+        ]
+      ]
+    }
+  },
+  "competitiveAnalysis": {
+    "marketStructure": "AWS/Azure/GCP 形成高度集中格局，竞争强度最高。",
+    "entryBarriers": {
+      "level": "极高",
+      "factors": [
+        "安全审查与政治风险",
+        "本土巨头生态壁垒",
+        "合规与认证成本巨大"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "特定行业合规服务",
+        "description": "聚焦细分行业合规工具与托管",
+        "difficulty": "难"
+      },
+      {
+        "area": "跨境企业服务",
+        "description": "服务中国企业在美合规与运营",
+        "difficulty": "中"
+      }
+    ]
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "全美多区域数据中心体系完善",
+      "networkQuality": "5/5",
+      "powerReliability": "高",
+      "naturalDisasterRisk": "区域差异大"
+    },
+    "talentPool": {
+      "availability": "高",
+      "costLevel": "工程师成本全球最高梯队",
+      "skillGaps": [
+        "云安全",
+        "AI/ML",
+        "大规模分布式系统"
+      ],
+      "educationSystem": "顶尖高校与人才生态强"
+    }
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "地缘政治",
+        "description": "对中国科技企业限制持续加码",
+        "probability": "高",
+        "impact": "高",
+        "mitigation": "聚焦非敏感行业与合作模式",
+        "owner": "CEO + 合规团队"
+      },
+      {
+        "category": "市场竞争",
+        "description": "本土巨头规模与生态优势显著",
+        "probability": "高",
+        "impact": "高",
+        "mitigation": "差异化行业解决方案",
+        "owner": "业务负责人"
+      }
+    ],
+    "overallRiskScore": 9
+  },
+  "sources": [
+    {
+      "title": "宏观与人口",
+      "links": [
+        {
+          "label": "FRED: GDP USA (2024)",
+          "url": "https://fred.stlouisfed.org/series/MKTGDPUSA646NWDB"
+        },
+        {
+          "label": "FRED: GDP per Capita USA (2024)",
+          "url": "https://fred.stlouisfed.org/series/PCAGDPUSA646NWDB"
+        },
+        {
+          "label": "FRED: Population USA (2024)",
+          "url": "https://fred.stlouisfed.org/series/POPTOTUSA647NWDB"
+        }
+      ]
+    },
+    {
+      "title": "互联网与人口结构",
+      "links": [
+        {
+          "label": "Datareportal Digital 2026 United States",
+          "url": "https://datareportal.com/reports/digital-2026-united-states"
+        }
+      ]
+    },
+    {
+      "title": "云市场规模",
+      "links": [
+        {
+          "label": "Statista Public Cloud United States 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/united-states"
+        },
+        {
+          "label": "Statista IaaS United States 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/infrastructure-as-a-service/united-states"
+        }
+      ]
+    },
+    {
+      "title": "云区与可用区",
+      "links": [
+        {
+          "label": "AWS Regions and AZs",
+          "url": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+        },
+        {
+          "label": "Azure Geographies (Regions list)",
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "label": "Azure Availability Zones (min 3 zones)",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-web-pubsub/concept-availability-zones"
+        },
+        {
+          "label": "Google Cloud Geography and Regions",
+          "url": "https://cloud.google.com/docs/geography-and-regions"
+        },
+        {
+          "label": "Alibaba Cloud Global Locations",
+          "url": "https://www.alibabacloud.com/global-locations"
+        },
+        {
+          "label": "Alibaba Cloud first US data center launched in Mar 2015 (press release 2015-10-09)",
+          "url": "https://www.alibabacloud.com/press-room/alibaba-cloud-opens-second-us-data-center-in-silicon-valley"
+        }
+      ]
+    },
+    {
+      "title": "数据与隐私",
+      "links": [
+        {
+          "label": "CCPA/CPRA",
+          "url": "https://oag.ca.gov/privacy/ccpa"
+        }
+      ]
+    }
+  ],
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部",
+        "生活服务",
+        "社交娱乐",
+        "电商",
+        "新兴媒体",
+        "企业服务"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": [
+      {
+        "name": "YouTube",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 246152305.0,
+          "downloads": 6409150.0,
+          "revenue": 338906966.1
+        },
+        "description": "YouTube 官方应用，可观看、订阅与上传视频，浏览推荐内容并与创作者互动。",
+        "highlights": [
+          "MAU同比: 1.8%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Photo & Video",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "news": [
+          {
+            "title": "YouTube TV Plans将于2026年推出",
+            "date": "2025-12-10",
+            "source": "YouTube Blog",
+            "url": "https://blog.youtube/news-and-events/introducing-youtube-tv-plans-launching-early-2026/",
+            "summary": "YouTube TV宣布将推出超过10个按内容类型划分的套餐，并保留DVR、多视角等核心功能。"
+          },
+          {
+            "title": "YouTube公布10月产品与创作者更新",
+            "date": "2025-11-03",
+            "source": "YouTube Blog",
+            "url": "https://blog.youtube/news-and-events/youtube-updates-october-2025/",
+            "summary": "YouTube发布一系列创作者与TV端更新，包括更高分辨率缩略图与创作者工具等。"
+          },
+          {
+            "title": "Made on YouTube 2025发布新AI与创作者工具",
+            "date": "2025-09-16",
+            "source": "YouTube Blog",
+            "url": "https://blog.youtube/news-and-events/made-on-youtube-2025/",
+            "summary": "YouTube在Made on YouTube 2025介绍多项创作者工具与AI能力，包括Shorts与Studio相关新功能。"
+          }
+        ]
+      },
+      {
+        "name": "Google",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 229085124.0,
+          "downloads": 9064018.0,
+          "revenue": 15509.27
+        },
+        "description": "美国跨国科技公司，业务涵盖搜索与在线广告、云计算、软件和人工智能等。",
+        "highlights": [
+          "MAU同比: 6.3%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Utilities",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "Google 官方搜索应用，提供搜索、Discover 资讯流与 Google Lens 等功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Google",
+            "url": "https://apps.apple.com/us/app/google/id284815942"
+          }
+        ],
+        "news": [
+          {
+            "title": "Google在Workspace中更新Gemini能力",
+            "date": "2026-03-10",
+            "source": "Google",
+            "url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026/",
+            "summary": "Google宣布Gemini在Docs、Sheets、Slides与Drive的功能更新。"
+          }
+        ]
+      },
+      {
+        "name": "Gmail - Email by Google",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 225324976.0,
+          "downloads": 6235854.0,
+          "revenue": 49130155.52
+        },
+        "description": "Google 官方邮箱应用，提供安全邮件收发、搜索、通知与多账户管理等功能。",
+        "highlights": [
+          "MAU同比: -0.7%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Productivity",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "谷歌官方邮箱应用，支持多账户、通知与强搜索等功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Gmail",
+            "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480"
+          }
+        ],
+        "news": [
+          {
+            "title": "Gmail 进入 Gemini 时代",
+            "date": "2026-01-08",
+            "source": "Google Blog",
+            "url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/",
+            "summary": "Gmail 推出 AI Overviews、Help Me Write 等功能，强化邮件摘要与写作辅助。"
+          },
+          {
+            "title": "Google 回顾 1 月 AI 更新（包含 Gmail AI 功能）",
+            "date": "2026-02-04",
+            "source": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/",
+            "summary": "Google 总结 1 月 AI 动态，强调 Gmail 的 AI 工具与个性化能力更新。"
+          }
+        ]
+      },
+      {
+        "name": "Google Maps",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 219782515.0,
+          "downloads": 7307911.0,
+          "revenue": 1010.65
+        },
+        "description": "地图与导航应用，提供实时交通、路线导航、地点搜索与评论信息等。",
+        "highlights": [
+          "MAU同比: 4.3%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Navigation",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "谷歌地图与导航应用，提供实时路况、路线规划与地点发现等功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Google Maps",
+            "url": "https://apps.apple.com/us/app/google-maps/id585027354"
+          }
+        ],
+        "news": [
+          {
+            "title": "Google Maps 引入 Gemini 增强导航",
+            "date": "2025-11-05",
+            "source": "Google Blog",
+            "url": "https://blog.google/products/maps/gemini-navigation-features-landmark-lens/",
+            "summary": "Google Maps 推出基于 Gemini 的对话式导航、地标指引与主动交通提示等能力。"
+          },
+          {
+            "title": "Google Maps 通过 Gemini 提升导航与免手动体验",
+            "date": "2025-11-05",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2025/11/05/google-maps-bakes-in-gemini-to-improve-navigation-and-hands-free-use/",
+            "summary": "报道解读 Gemini 在 Maps 的路线规划、语音交互与地标导航等功能升级。"
+          },
+          {
+            "title": "Google Maps Platform 推出多项 AI 产品工具",
+            "date": "2025-11-10",
+            "source": "Google Maps Platform",
+            "url": "https://mapsplatform.google.com/resources/blog/build-smarter-and-faster-new-ai-products-and-tools-from-google-maps-platform/",
+            "summary": "Google Maps Platform 宣布新的 AI 工具与产品更新，面向开发者提升构建效率。"
+          }
+        ]
+      },
+      {
+        "name": "Facebook",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 199337192.0,
+          "downloads": 9080255.0,
+          "revenue": 11845859.89
+        },
+        "description": "Meta 旗下社交网络应用，用于分享动态、加入社区与群组、浏览内容并与他人互动。",
+        "highlights": [
+          "MAU同比: -1.8%"
+        ],
+        "details": [
+          "发行商: Meta Platforms",
+          "类别: Social",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "summary": "Meta 旗下社交网络应用，用于浏览动态、加入群组、观看短视频并使用 Marketplace 等功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Facebook",
+            "url": "https://apps.apple.com/tm/app/facebook/id284882215"
+          }
+        ],
+        "news": [
+          {
+            "title": "Meta发布2025年公司亮点回顾",
+            "date": "2025-12-19",
+            "source": "Meta",
+            "url": "https://about.fb.com/news/2025/12/ai-breakthroughs-advanced-ai-glasses-meta-2025-highlights",
+            "summary": "Meta发布2025年亮点回顾，涵盖AI、设备与平台发展。"
+          }
+        ]
+      },
+      {
+        "name": "Google Chrome",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 198080951.0,
+          "downloads": 6722825.0,
+          "revenue": 438.03
+        },
+        "description": "Google 浏览器应用，提供快速、安全的网页浏览、搜索、翻译与密码管理等功能。",
+        "highlights": [
+          "MAU同比: 1.5%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Utilities",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "Google 官方移动浏览器，提供快速浏览、搜索与跨设备同步功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Google Chrome",
+            "url": "https://apps.apple.com/us/app/google-chrome/id535886823"
+          }
+        ],
+        "news": [
+          {
+            "title": "Chrome 桌面端稳定版更新至 146",
+            "date": "2026-03-10",
+            "source": "Chrome Releases",
+            "url": "https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html",
+            "summary": "Chrome 146 稳定版开始向 Windows、Mac、Linux 推送，包含修复与改进。"
+          },
+          {
+            "title": "Chrome Android 版更新至 146",
+            "date": "2026-03-10",
+            "source": "Chrome Releases",
+            "url": "https://chromereleases.googleblog.com/2026/03/chrome-for-android-update_10.html",
+            "summary": "Chrome Android 版本更新至 146，重点为稳定性与性能改进。"
+          }
+        ]
+      },
+      {
+        "name": "Messenger",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 即时通讯",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 168813631.0,
+          "downloads": 6568930.0,
+          "revenue": 177716.48
+        },
+        "description": "Meta 旗下即时通讯应用，支持文字聊天、语音/视频通话、群聊与文件分享等。",
+        "highlights": [
+          "MAU同比: -2.0%"
+        ],
+        "details": [
+          "发行商: Meta Platforms",
+          "类别: Communication",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 即时通讯"
+        ],
+        "summary": "Meta 的即时通讯应用，支持文字消息、语音与视频通话等功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Messenger",
+            "url": "https://apps.apple.com/us/app/messenger/id454638411"
+          }
+        ],
+        "news": [
+          {
+            "title": "Meta发布2025年公司亮点回顾",
+            "date": "2025-12-19",
+            "source": "Meta",
+            "url": "https://about.fb.com/news/2025/12/ai-breakthroughs-advanced-ai-glasses-meta-2025-highlights",
+            "summary": "Meta发布2025年亮点回顾，涵盖AI、设备与平台发展。"
+          }
+        ]
+      },
+      {
+        "name": "WhatsApp Messenger",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 即时通讯",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 147954191.0,
+          "downloads": 13308272.0,
+          "revenue": 89.82
+        },
+        "description": "端到端加密的即时通讯与通话应用，支持文字、语音、视频与群聊等。",
+        "highlights": [
+          "MAU同比: 4.1%"
+        ],
+        "details": [
+          "发行商: Meta Platforms",
+          "类别: Communication",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 即时通讯"
+        ],
+        "summary": "Meta 旗下即时通讯与通话应用，支持端到端加密消息与跨设备使用。",
+        "summarySources": [
+          {
+            "label": "App Store - WhatsApp Messenger",
+            "url": "https://apps.apple.com/us/app/whatsapp-messenger/id310633997"
+          }
+        ],
+        "news": [
+          {
+            "title": "Meta发布2025年公司亮点回顾",
+            "date": "2025-12-19",
+            "source": "Meta",
+            "url": "https://about.fb.com/news/2025/12/ai-breakthroughs-advanced-ai-glasses-meta-2025-highlights",
+            "summary": "Meta发布2025年亮点回顾，涵盖AI、设备与平台发展。"
+          }
+        ]
+      },
+      {
+        "name": "TikTok",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 137715829.0,
+          "downloads": 19337724.0,
+          "revenue": 453845496.4
+        },
+        "description": "短视频平台与创作者社区，用户可观看、创作并分享各类短视频内容。",
+        "highlights": [
+          "MAU同比: 10.4%"
+        ],
+        "details": [
+          "发行商: Bytedance 字节跳动",
+          "类别: Social",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "news": [
+          {
+            "title": "TikTok Shop启动最大假日购物季",
+            "date": "2025-11-12",
+            "source": "TikTok Newsroom",
+            "url": "https://newsroom.tiktok.com/tiktok-shop-kicks-off-our-biggest-holiday-season-ever",
+            "summary": "TikTok Shop宣布黑五到网一期间开启年度最大假日促销季，并推出礼品卡与延长退货等购物体验更新。"
+          },
+          {
+            "title": "TikTok宣布美国合资实体完成",
+            "date": "2026-01-22",
+            "source": "The Washington Post",
+            "url": "https://www.washingtonpost.com/technology/2026/01/22/tiktok-deal-us-spinoff-finalized/",
+            "summary": "TikTok表示已完成美国业务合资实体设立，重点强调美国数据与算法安全治理，ByteDance保留少数股权。"
+          },
+          {
+            "title": "TikTok将在欧盟强化年龄验证",
+            "date": "2026-01-16",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/jan/16/tiktok-to-strengthen-age-verification-technology-across-eu",
+            "summary": "TikTok称将在欧盟上线更强的年龄验证技术，通过资料与行为信号识别疑似未满13岁账号，并提供申诉验证机制。"
+          }
+        ]
+      },
+      {
+        "name": "Instagram",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 129628705.0,
+          "downloads": 12933995.0,
+          "revenue": 11193685.55
+        },
+        "description": "Meta 旗下图片与视频社交应用，支持动态、Stories、Reels、私信与内容发现。",
+        "highlights": [
+          "MAU同比: 3.2%"
+        ],
+        "details": [
+          "发行商: Meta Platforms",
+          "类别: Social",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "summary": "Meta 旗下社交应用，用于分享照片与视频、浏览动态与短视频内容。",
+        "summarySources": [
+          {
+            "label": "App Store - Instagram",
+            "url": "https://apps.apple.com/us/app/instagram/id389801252"
+          }
+        ],
+        "news": [
+          {
+            "title": "Meta发布2025年公司亮点回顾",
+            "date": "2025-12-19",
+            "source": "Meta",
+            "url": "https://about.fb.com/news/2025/12/ai-breakthroughs-advanced-ai-glasses-meta-2025-highlights",
+            "summary": "Meta发布2025年亮点回顾，涵盖AI、设备与平台发展。"
+          }
+        ]
+      },
+      {
+        "name": "Amazon Shopping",
+        "industry": "电商",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 118238592.0,
+          "downloads": 6825026.0,
+          "revenue": 93342637.91
+        },
+        "description": "Amazon 官方购物应用，用于浏览商品、查看评价、下单支付以及订单与物流跟踪等购物功能。",
+        "highlights": [
+          "MAU同比: -4.3%"
+        ],
+        "details": [
+          "发行商: Amazon Mobile",
+          "类别: Shopping",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商"
+        ],
+        "summary": "亚马逊官方购物应用，用于浏览商品、查看评价、下单与订单追踪。",
+        "summarySources": [
+          {
+            "label": "App Store - Amazon Shopping",
+            "url": "https://apps.apple.com/us/app/amazon-shopping/id297606951"
+          }
+        ],
+        "news": [
+          {
+            "title": "Amazon公布2025年Prime配送速度纪录",
+            "date": "2026-02-03",
+            "source": "Amazon",
+            "url": "https://press.aboutamazon.com/2026/2/amazon-sets-new-prime-delivery-speed-record-in-2025-with-over-13-billion-items-arriving-the-same-or-next-day-around-the-world",
+            "summary": "Amazon称2025年超过130亿件商品实现次日或当日送达，创下配送速度纪录。"
+          },
+          {
+            "title": "Amazon发布2025年第四季度财报",
+            "date": "2026-02-05",
+            "source": "Amazon IR",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+            "summary": "Amazon发布2025年第四季度业绩，披露营收与AWS等业务增速。"
+          },
+          {
+            "title": "Amazon News发布3月10日公司要闻",
+            "date": "2026-03-10",
+            "source": "Amazon",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company",
+            "summary": "Amazon News汇总当日公司要闻，其中提到AWS推出面向医疗的Connect Health。"
+          }
+        ]
+      },
+      {
+        "name": "Google Photos: Backup & Edit",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 114852872.0,
+          "downloads": 3596246.0,
+          "revenue": 28164989.63
+        },
+        "description": "照片与视频备份、整理与编辑应用，提供 AI 搜索与编辑等功能。",
+        "highlights": [
+          "MAU同比: -0.2%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Photography",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "Google Photos 照片与视频备份、整理和搜索应用，提供编辑与智能管理功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Google Photos",
+            "url": "https://apps.apple.com/us/app/google-photos/id962194608"
+          }
+        ],
+        "news": [
+          {
+            "title": "Google Photos 推出新视频编辑工具",
+            "date": "2025-12-09",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2025/12/09/google-photos-launches-new-video-editing-tools/",
+            "summary": "Google Photos 推出模板与新编辑器，提升短视频与回忆视频制作效率。"
+          },
+          {
+            "title": "Google Photos 2025 回顾引入 Gemini 能力",
+            "date": "2025-12-03",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2025/12/03/google-photos-2025-recap-turns-to-gemini-to-find-your-highlights/",
+            "summary": "Google Photos 使用 Gemini 生成年度回顾并增强回忆推荐。"
+          },
+          {
+            "title": "Google Photos 将登陆三星电视",
+            "date": "2026-01-02",
+            "source": "Samsung Newsroom",
+            "url": "https://news.samsung.com/us/samsung-google-photos-ai-tv-lineup-helping-relive-favorite-memories-big-screen",
+            "summary": "三星宣布 2026 年在电视端引入 Google Photos 体验。"
+          }
+        ]
+      },
+      {
+        "name": "Google Drive",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 107290356.0,
+          "downloads": 3344103.0,
+          "revenue": 2870810.72
+        },
+        "description": "云存储与协作应用，可安全存储、共享与管理文件，并支持扫描上传文档等。",
+        "highlights": [
+          "MAU同比: -6.0%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Productivity",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "Google Drive 云存储与文件协作应用，可在多设备访问、分享与管理文件。",
+        "summarySources": [
+          {
+            "label": "App Store - Google Drive",
+            "url": "https://apps.apple.com/gd/app/google-drive/id507874739"
+          }
+        ],
+        "news": [
+          {
+            "title": "Google在Workspace中更新Gemini能力",
+            "date": "2026-03-10",
+            "source": "Google",
+            "url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026/",
+            "summary": "Google宣布Gemini在Docs、Sheets、Slides与Drive的功能更新。"
+          }
+        ]
+      },
+      {
+        "name": "Spotify: Music and Podcasts",
+        "industry": "新兴媒体",
+        "industryPath": "一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 在线音频",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 99907153.0,
+          "downloads": 6692386.0,
+          "revenue": 33103298.45
+        },
+        "description": "音乐与播客流媒体应用，可收听海量歌曲与播客并创建个性化播放列表。",
+        "highlights": [
+          "MAU同比: 1.3%"
+        ],
+        "details": [
+          "发行商: Spotify",
+          "类别: Music & Audio",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 在线音频"
+        ],
+        "news": [
+          {
+            "title": "Spotify与NMPA达成独立出版商直接授权合作",
+            "date": "2025-11-11",
+            "source": "Spotify Newsroom",
+            "url": "https://newsroom.spotify.com/2025-11-11/spotify-nmpa-independent-publisher-licensing/",
+            "summary": "Spotify与NMPA推出Opt-In Portal，允许独立出版商直接授权音视频权利。"
+          },
+          {
+            "title": "Spotify与BMG签署美国直接授权协议",
+            "date": "2025-10-08",
+            "source": "Spotify Newsroom",
+            "url": "https://newsroom.spotify.com/2025-10-08/bmg-spotify-direct-licensing-us-deal/",
+            "summary": "Spotify与BMG达成美国多年度直接授权协议，强调为词曲作者创造更多价值。"
+          },
+          {
+            "title": "Spotify上线每周“迷你Wrapped”数据统计",
+            "date": "2025-11-06",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/news/815521/spotify-listening-stats-weekly-feature-wrapped",
+            "summary": "Spotify推出每周听歌统计功能，提供近期热门歌曲与艺术家概览并支持分享。"
+          }
+        ]
+      },
+      {
+        "name": "Snapchat",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 84922968.0,
+          "downloads": 7364883.0,
+          "revenue": 93593270.49
+        },
+        "description": "以“相机+聊天”为核心的社交应用，可分享照片/短视频、使用滤镜并进行消息与视频通话。",
+        "highlights": [
+          "MAU同比: -4.4%"
+        ],
+        "details": [
+          "发行商: Snap",
+          "类别: Communication",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "news": [
+          {
+            "title": "Snapchat推出创作者订阅",
+            "date": "2026-02-17",
+            "source": "Snap Newsroom",
+            "url": "https://newsroom.snap.com/snapchat-launches-creator-subscriptions",
+            "summary": "Snapchat宣布Creator Subscriptions，先在部分创作者中测试并计划扩展到更多市场。"
+          },
+          {
+            "title": "Snap Map上线扩展到达提醒",
+            "date": "2026-02-09",
+            "source": "Snap Newsroom",
+            "url": "https://newsroom.snap.com/expanded-arrival-notifications-snap-map",
+            "summary": "Snapchat在Snap Map上扩展到达提醒功能，支持一次性或周期性提醒并强调隐私设置。"
+          },
+          {
+            "title": "Snap与卢浮宫推出AR体验",
+            "date": "2026-02-18",
+            "source": "Snap Newsroom",
+            "url": "https://newsroom.snap.com/the-incredible-unknowns",
+            "summary": "Snap与卢浮宫合作推出AR项目，让观众通过手机体验馆藏作品的数字化解读。"
+          }
+        ]
+      },
+      {
+        "name": "Google Calendar",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 84887042.0,
+          "downloads": 2764438.0,
+          "revenue": 0.0
+        },
+        "description": "Google 官方日历应用，支持创建事件、多个日历与任务管理，并可从 Gmail 自动添加行程。",
+        "highlights": [
+          "MAU同比: 2.2%"
+        ],
+        "details": [
+          "发行商: Google",
+          "类别: Productivity",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "summary": "Google 官方日历应用，用于创建与管理日程、任务，并支持多日历协作。",
+        "summarySources": [
+          {
+            "label": "App Store - Google Calendar",
+            "url": "https://apps.apple.com/pg/app/google-calendar-get-organised/id909319292/"
+          }
+        ],
+        "news": [
+          {
+            "title": "Google Calendar 代理人更新邮件将以主账号名义发送",
+            "date": "2026-03-09",
+            "source": "Google Workspace Updates",
+            "url": "https://workspaceupdates.googleblog.com/2026/03/updates-to-meetings-made-by-delegate-user-are-now-sent-in-the-name-of-the-principal.html",
+            "summary": "Google Calendar 调整代理人更新会议邮件的发送身份，提升参会者一致性。"
+          },
+          {
+            "title": "Google Calendar 与 Meet 事件关联规则优化",
+            "date": "2026-03-04",
+            "source": "Google Workspace Updates",
+            "url": "https://workspaceupdates.googleblog.com/2026/03/improving-the-connection-between-google-calendar-events-and-google-meet-calls.html",
+            "summary": "Google 更新会议代码与日历事件绑定规则，降低共享错误。"
+          },
+          {
+            "title": "Google Calendar 自动显示自有二级日历",
+            "date": "2026-01-19",
+            "source": "Google Workspace Updates",
+            "url": "https://workspaceupdates.googleblog.com/2026/01/automatic-addition-owned-secondary-calendars.html",
+            "summary": "Calendar 将自动显示用户拥有的二级日历并提供管理建议。"
+          }
+        ]
+      },
+      {
+        "name": "ChatGPT",
+        "industry": "企业服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 企业服务 / 三级行业: 企业服务 / 四级行业: 企业服务 / 五级行业: AI效率",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 83014082.0,
+          "downloads": 31507246.0,
+          "revenue": 342004749.1
+        },
+        "description": "OpenAI 官方 ChatGPT 移动应用，支持随时对话、语音交流并可对照片提问。",
+        "highlights": [
+          "MAU同比: 201.3%"
+        ],
+        "details": [
+          "发行商: OpenAI",
+          "类别: Productivity",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 企业服务 / 三级行业: 企业服务 / 四级行业: 企业服务 / 五级行业: AI效率"
+        ],
+        "summary": "OpenAI 官方移动端应用，提供 AI 对话、图像生成、语音等功能，面向日常问答与内容创作。",
+        "summarySources": [
+          {
+            "label": "App Store - ChatGPT",
+            "url": "https://apps.apple.com/us/app/openai-chatgpt/id6448311069"
+          }
+        ],
+        "news": [
+          {
+            "title": "OpenAI与NVIDIA宣布战略合作部署10GW算力",
+            "date": "2025-09-22",
+            "source": "OpenAI",
+            "url": "https://openai.com/index/openai-nvidia-systems-partnership//",
+            "summary": "OpenAI宣布与NVIDIA达成战略合作，部署至少10GW的AI数据中心算力以支撑下一代模型。"
+          },
+          {
+            "title": "OpenAI与SAP推出“OpenAI for Germany”",
+            "date": "2025-09-24",
+            "source": "OpenAI",
+            "url": "https://openai.com/global-affairs/openai-for-germany/",
+            "summary": "OpenAI与SAP合作面向德国公共部门推出主权化AI服务。"
+          }
+        ]
+      },
+      {
+        "name": "Samsung One UI Home",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 80966571.0,
+          "downloads": null,
+          "revenue": null
+        },
+        "description": "三星设备预装的系统桌面/启动器，用于在主屏幕上启动应用和小组件并提供导航体验。",
+        "highlights": [
+          "MAU同比: 7.0%"
+        ],
+        "details": [
+          "发行商: Samsung Electronics",
+          "类别: Personalization",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具"
+        ],
+        "news": [
+          {
+            "title": "Samsung 介绍 One UI 7 与 Galaxy AI 新体验",
+            "date": "2026-01-06",
+            "source": "Samsung Newsroom",
+            "url": "https://news.samsung.com/global/discover-the-full-potential-of-galaxy-ai-and-one-ui-7",
+            "summary": "三星介绍 One UI 7 与 Galaxy AI 的更新方向与体验提升。"
+          },
+          {
+            "title": "Samsung 推出 One UI 7 Beta 更新",
+            "date": "2026-03-10",
+            "source": "Samsung Newsroom",
+            "url": "https://news.samsung.com/global/a-new-era-of-galaxy-ai-samsung-unveils-one-ui-7-beta-for-more-devices",
+            "summary": "三星宣布 One UI 7 Beta 扩展至更多机型。"
+          }
+        ]
+      },
+      {
+        "name": "Temu: Shop Like a Billionaire",
+        "industry": "电商",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 70825537.0,
+          "downloads": 12440787.0,
+          "revenue": 0.0
+        },
+        "description": "Temu 购物应用，提供多品类低价商品与促销活动，支持下单与物流跟踪。",
+        "highlights": [
+          "MAU同比: -0.3%"
+        ],
+        "details": [
+          "发行商: 上海寻梦信息技术有限公司",
+          "类别: Shopping",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商"
+        ],
+        "news": [
+          {
+            "title": "IPC 报告：Temu 等推动跨境购物增长",
+            "date": "2026-01-22",
+            "source": "International Post Corporation",
+            "url": "https://www.ipc.be/news-portal/cross-border-e-commerce/2026/01/22/ipc-reports-surge-in-cross-border-shopping-and-rising-global-consumer-confidence",
+            "summary": "IPC 报告显示跨境购物增长，Temu 等平台在多市场被消费者重点提及。"
+          },
+          {
+            "title": "Temu 在英国的税务与利润问题引发关注",
+            "date": "2025-10-13",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/business/2025/oct/13/temu-uk-profits-tax",
+            "summary": "媒体关注 Temu 在英国的利润与税务安排，平台在当地经营模式引发讨论。"
+          }
+        ]
+      },
+      {
+        "name": "Pinterest",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 70774248.0,
+          "downloads": 6009398.0,
+          "revenue": 0.0
+        },
+        "description": "视觉内容与灵感发现应用，可浏览创意、保存 Pin 并创建主题灵感板。",
+        "highlights": [
+          "MAU同比: 10.1%"
+        ],
+        "details": [
+          "发行商: Pinterest",
+          "类别: Lifestyle",
+          "数据期: 25Q3",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区"
+        ],
+        "summary": "Pinterest 是视觉化的灵感与内容发现平台，用于发现并保存各类创意想法。",
+        "summarySources": [
+          {
+            "label": "Pinterest Help - What is Pinterest",
+            "url": "https://help.pinterest.com/en/guide/all-about-pinterest"
+          }
+        ],
+        "news": [
+          {
+            "title": "Pinterest发布2025年Q4与全年业绩",
+            "date": "2026-02-12",
+            "source": "Business Wire (via Seeking Alpha)",
+            "url": "https://seekingalpha.com/pr/20398540-pinterest-announces-fourth-quarter-and-full-year-2025-results-delivers-14-percent-revenue",
+            "summary": "Pinterest披露2025年Q4及全年业绩与用户规模。"
+          },
+          {
+            "title": "Pinterest发布2025年Q2业绩",
+            "date": "2025-08-07",
+            "source": "Pinterest IR",
+            "url": "https://investor.pinterestinc.com/news-and-events/press-releases/press-releases-details/2025/Pinterest-Announces-Second-Quarter-2025-Results-Delivers-17-Revenue-Growth-and-Record-Users/default.aspx",
+            "summary": "Pinterest Q2收入与MAU继续增长。"
+          }
+        ]
+      }
+    ]
+  },
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部",
+        "生活服务",
+        "社交娱乐",
+        "电商",
+        "游戏",
+        "新兴媒体",
+        "企业服务",
+        "数字金融"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": [
+      {
+        "name": "微软",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 363869353.0,
+          "downloads": 58122699.0,
+          "revenue": 484543845.72
+        },
+        "description": "美国跨国科技公司，业务涵盖软件、云计算、人工智能、办公与游戏等领域。",
+        "highlights": [
+          "MAU同比: 2.7%",
+          "应用数: 57",
+          "一级行业: 生活服务",
+          "二级行业: 企业服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 微软",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+          "类别: Productivity",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "微软 FY26 Q2 财报公布",
+            "date": "2026-01-28",
+            "source": "Microsoft Investor Relations",
+            "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q2/press-release-webcast",
+            "summary": "微软发布 FY26 Q2 业绩，强调云与 AI 业务增长。"
+          },
+          {
+            "title": "Microsoft 365 Copilot Wave 3 与 E7 套件发布",
+            "date": "2026-03-09",
+            "source": "Microsoft 365 Blog",
+            "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/powering-frontier-transformation-with-copilot-and-agents/",
+            "summary": "微软发布 Copilot Wave 3 与 Agent 365，并推出 E7 套件以强化 AI 与安全能力。"
+          },
+          {
+            "title": "Microsoft 365 Copilot 2 月更新",
+            "date": "2026-02-01",
+            "source": "Microsoft Tech Community",
+            "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/what%E2%80%99s-new-in-microsoft-365-copilot--february-2026/4496489",
+            "summary": "Copilot 在移动端、会议与文档场景持续更新，提升内容生产与协作效率。"
+          }
+        ]
+      },
+      {
+        "name": "字节跳动",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 200083674.0,
+          "downloads": 48216622.0,
+          "revenue": 514574275.85999995
+        },
+        "description": "中国互联网科技公司，旗下有抖音/ TikTok、今日头条、CapCut 等产品。",
+        "highlights": [
+          "MAU同比: 12.4%",
+          "应用数: 9",
+          "一级行业: 社交娱乐",
+          "二级行业: 生活服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 字节跳动",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社区平台 / 五级行业: 综合社区",
+          "类别: Social",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "TikTok 美国合资实体达成以避免禁令",
+            "date": "2026-01-22",
+            "source": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/tiktok-reaches-deal-for-new-us-joint-venture-to-avoid-american-ban-4461801",
+            "summary": "路透报道 TikTok 与美国投资者达成合资结构，ByteDance 保留少数股权。"
+          },
+          {
+            "title": "TikTok 表示美国分拆已完成",
+            "date": "2026-01-22",
+            "source": "The Washington Post",
+            "url": "https://www.washingtonpost.com/technology/2026/01/22/tiktok-deal-us-spinoff-finalized/",
+            "summary": "报道称 TikTok 美国业务完成分拆，成立多数美国控股合资实体。"
+          },
+          {
+            "title": "苹果限制美国用户下载部分字节跳动应用",
+            "date": "2026-03-06",
+            "source": "Wired",
+            "url": "https://www.wired.com/story/bytedance-apps-are-no-longer-available-in-us-app-stores",
+            "summary": "报道指出美国地区对字节跳动部分应用下载与更新实施限制。"
+          }
+        ]
+      },
+      {
+        "name": "腾讯",
+        "industry": "游戏",
+        "industryPath": "一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 91554826.0,
+          "downloads": 37475382.0,
+          "revenue": 323269309.21999997
+        },
+        "description": "中国互联网科技公司，提供社交与通信、数字内容、云计算与金融科技等服务。",
+        "highlights": [
+          "MAU同比: 5.1%",
+          "应用数: 76",
+          "一级行业: 游戏",
+          "二级行业: 社交娱乐",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 腾讯",
+          "行业链路: 一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+          "类别: Strategy",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "腾讯发布 2025 年第三季度业绩",
+            "date": "2025-11-13",
+            "source": "Tencent (PRNewswire)",
+            "url": "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-third-quarter-results-302614403.html",
+            "summary": "腾讯披露 3Q2025 业绩，强调游戏、广告与金融科技业务增长以及 AI 投入。"
+          },
+          {
+            "title": "腾讯云与泰国 Bitkub 达成战略合作",
+            "date": "2025-12-17",
+            "source": "Tencent Cloud (PRNewswire)",
+            "url": "https://www.prnewswire.com/apac/news-releases/tencent-cloud-announces-strategic-partnership-with-thailands-leading-digital-asset-exchange-bitkub-302644441.html",
+            "summary": "腾讯云与 Bitkub 合作提供云与 AI 能力，支持数字资产平台扩展。"
+          },
+          {
+            "title": "腾讯发布全球场景化 AI 能力与平台升级",
+            "date": "2025-09-16",
+            "source": "Tencent",
+            "url": "https://www.tencent.com/en-us/articles/2202183.html",
+            "summary": "腾讯在全球数字生态峰会上发布 AI 能力与云产品升级，强调海外增长。"
+          }
+        ]
+      },
+      {
+        "name": "拼多多",
+        "industry": "电商",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 71085443.0,
+          "downloads": 12613625.0,
+          "revenue": 0.0
+        },
+        "description": "中国电商平台公司，旗下主平台为拼多多，主打高性价比与社交/拼团购物。",
+        "highlights": [
+          "MAU同比: -0.2%",
+          "应用数: 2",
+          "一级行业: 电商",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 拼多多",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+          "类别: Shopping",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "PDD Holdings 发布 2025 年第三季度业绩",
+            "date": "2025-11-18",
+            "source": "GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2025/11/18/3043047/0/en/PDD-Holdings-Announces-Unaudited-Third-Quarter-2025-Financial-Results.html",
+            "summary": "PDD Holdings 披露 3Q2025 财报与经营数据。"
+          },
+          {
+            "title": "PDD 财报推动市场关注",
+            "date": "2025-11-18",
+            "source": "Investors.com",
+            "url": "https://www.investors.com/news/technology/pdd-temu-earnings-q3-2025-pdd-stock/",
+            "summary": "媒体解读财报对 PDD 与 Temu 业务预期的影响。"
+          }
+        ]
+      },
+      {
+        "name": "SHEIN",
+        "industry": "电商",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 55091500.0,
+          "downloads": 7667177.0,
+          "revenue": 0.0
+        },
+        "description": "SHEIN 官方购物应用，提供时尚服饰及家居、美妆、配饰等多品类在线购物。",
+        "highlights": [
+          "MAU同比: 12.8%",
+          "应用数: 2",
+          "一级行业: 电商",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: SHEIN",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+          "类别: Shopping",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "法国法院驳回暂停 Shein 平台的请求",
+            "date": "2025-12-19",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/business/2025/12/19/french-court-rejects-government-bid-to-suspend-shein-e-commerce-platform",
+            "summary": "巴黎法院认为全面暂停措施“不相称”，但要求 Shein 在恢复相关业务前落实可靠的年龄验证。"
+          },
+          {
+            "title": "法国启动对 Shein 的暂停程序审查",
+            "date": "2025-11-06",
+            "source": "Le Monde",
+            "url": "https://www.lemonde.fr/en/economy/article/2025/11/06/france-seeks-to-suspend-shein-in-unprecedented-battle_6747178_19.html",
+            "summary": "法国政府以平台出现违法商品为由推进暂停程序，要求 Shein加强合规与治理。"
+          },
+          {
+            "title": "Shein 据称预计 2025 年利润约 20 亿美元",
+            "date": "2025-11-06",
+            "source": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2025-11-06/shein-eyes-2-billion-profit-in-2025-despite-us-tariff-headwinds",
+            "summary": "媒体称 Shein 向投资者给出利润预期，并在关税不确定性下评估下一步资本计划。"
+          }
+        ]
+      },
+      {
+        "name": "阿里",
+        "industry": "电商",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 26004612.0,
+          "downloads": 10780369.0,
+          "revenue": 471813.59
+        },
+        "description": "中国互联网与电商集团，业务涵盖电商、云计算、数字媒体与物流等领域。",
+        "highlights": [
+          "MAU同比: 18.4%",
+          "应用数: 12",
+          "一级行业: 电商",
+          "二级行业: 金融",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 阿里",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 电商 / 四级行业: 平台电商 / 五级行业: 平台电商",
+          "类别: Shopping",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "阿里巴巴发布 2025 年 9 月季度业绩",
+            "date": "2025-11-25",
+            "source": "Business Wire",
+            "url": "https://www.businesswire.com/news/home/20251124757764/en/Alibaba-Group-Announces-September-Quarter-2025-Results-and-Interim-Results-for-the-Six-Months-Ended-September-30-2025",
+            "summary": "阿里巴巴披露 2025 年 9 月季度财报，强调 AI 与云业务增长。"
+          },
+          {
+            "title": "淘宝天猫 2025 年双 11 实现稳健增长",
+            "date": "2025-11-15",
+            "source": "Alibaba Group",
+            "url": "https://home.alibabagroup.com/document-1926184987447525376",
+            "summary": "阿里发布双 11 战报，强调品牌增长与 AI 工具带来的运营效率提升。"
+          },
+          {
+            "title": "阿里巴巴将于 2026-03-19 公布 12 月季度业绩",
+            "date": "2026-03-06",
+            "source": "Alibaba Group",
+            "url": "https://www.alibabagroup.com/en-US/document-1965937613500055552",
+            "summary": "阿里宣布 2025 年 12 月季度财报发布时间及电话会安排。"
+          }
+        ]
+      },
+      {
+        "name": "缤客（Booking",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 非泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 本地服务 / 五级行业: 到店服务",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 21551211.0,
+          "downloads": 6262151.0,
+          "revenue": 0.0
+        },
+        "description": "Booking.com 在线旅行代理平台，提供全球住宿预订等旅行服务。",
+        "highlights": [
+          "MAU同比: 12.6%",
+          "应用数: 5",
+          "一级行业: 生活服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 缤客（Booking",
+          "行业链路: 一级行业: 非泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 本地服务 / 五级行业: 到店服务",
+          "类别: Travel & Local",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "Booking Holdings 宣布 2025 Q4 财报与电话会",
+            "date": "2026-01-21",
+            "source": "Booking Holdings",
+            "url": "https://ir.bookingholdings.com/news-releases/news-release-details/booking-holdings-reports-fourth-quarter-and-full-year-2025-earnings-february-19-2026",
+            "summary": "Booking Holdings 公布 Q4 财报与电话会安排。"
+          },
+          {
+            "title": "Booking Holdings Q4 财报前市场关注升温",
+            "date": "2026-02-19",
+            "source": "Zacks (via Nasdaq)",
+            "url": "https://www.nasdaq.com/articles/booking-holdings-bkng-q4-earnings-estimates-likely-risen",
+            "summary": "市场关注 Booking Holdings Q4 财报表现与预期变化。"
+          }
+        ]
+      },
+      {
+        "name": "杭州影笑",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 创意工具",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 15469248.0,
+          "downloads": 4558430.0,
+          "revenue": 2235639.13
+        },
+        "description": "移动影像应用公司，提供图片与视频编辑类产品（如 InShot）。",
+        "highlights": [
+          "MAU同比: -2.8%",
+          "应用数: 15",
+          "一级行业: 生活服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 杭州影笑",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 创意工具",
+          "类别: Photography",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "杭州影笑发布校招岗位",
+            "date": "2025-04-25",
+            "source": "四川农业大学",
+            "url": "https://yscm.sicau.edu.cn/info/1033/10478.htm",
+            "summary": "发布公司与岗位信息。"
+          },
+          {
+            "title": "InShot应用更新",
+            "date": "2026-02-09",
+            "source": "App Store",
+            "url": "https://apps.apple.com/us/app/inshot-video-editor/id997362197",
+            "summary": "新增功能并优化体验。"
+          }
+        ]
+      },
+      {
+        "name": "金科文化",
+        "industry": "游戏",
+        "industryPath": "一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 8236451.0,
+          "downloads": 6650471.0,
+          "revenue": 546096.4400000001
+        },
+        "description": "“会说话的汤姆猫”IP运营公司，业务涵盖游戏、动画与衍生内容。",
+        "highlights": [
+          "MAU同比: -19.4%",
+          "应用数: 14",
+          "一级行业: 游戏",
+          "二级行业: 社交娱乐",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 金科文化",
+          "行业链路: 一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+          "类别: Casual",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "汤姆猫发布2025年业绩预告",
+            "date": "2026-02-02",
+            "source": "搜狐",
+            "url": "https://www.sohu.com/a/982573193_122121789",
+            "summary": "披露2025年度业绩预告。"
+          },
+          {
+            "title": "汤姆猫披露2025年三季报",
+            "date": "2025-10-27",
+            "source": "新浪财经",
+            "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_Bulletin/stockid/300459/page_type/sjdbg.phtml",
+            "summary": "公司披露三季报公告。"
+          }
+        ]
+      },
+      {
+        "name": "合合信息",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 8034870.0,
+          "downloads": 1651504.0,
+          "revenue": 7038116.58
+        },
+        "description": "AI与大数据科技公司，提供OCR文本识别与商业数据智能产品与服务。",
+        "highlights": [
+          "MAU同比: 11.6%",
+          "应用数: 2",
+          "一级行业: 生活服务",
+          "二级行业: 教育",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 合合信息",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+          "类别: Productivity",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "合合信息发布2025年度业绩快报",
+            "date": "2026-02-26",
+            "source": "每经网",
+            "url": "https://www.nbd.com.cn/articles/2026-02-26/4270234.html",
+            "summary": "业绩快报显示公司2025年营收与净利润同比增长。"
+          },
+          {
+            "title": "合合信息推进H股上市及产品进展",
+            "date": "2026-03-11",
+            "source": "经济观察网",
+            "url": "https://www.eeo.com.cn/2026/0311/809039.shtml",
+            "summary": "报道提到公司H股上市推进、股东持股变化及多模态产品发布。"
+          }
+        ]
+      },
+      {
+        "name": "智谱",
+        "industry": "企业服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 企业服务 / 三级行业: 企业服务 / 四级行业: 企业服务 / 五级行业: AI效率",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 6654817.0,
+          "downloads": 3390981.0,
+          "revenue": 25857914.98
+        },
+        "description": "中国人工智能公司（Zhipu AI/Z.ai），专注大模型与AI应用。",
+        "highlights": [
+          "MAU同比: -2.5%",
+          "应用数: 5",
+          "一级行业: 企业服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 智谱",
+          "行业链路: 一级行业: 泛互 / 二级行业: 企业服务 / 三级行业: 企业服务 / 四级行业: 企业服务 / 五级行业: AI效率",
+          "类别: Education",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "智谱发布GLM-5并冲刺融资",
+            "date": "2026-02-11",
+            "source": "Reuters",
+            "url": "https://www.reuters.com/world/china/chinas-zhipu-ai-launches-new-model-glm-5-2026-02-11/",
+            "summary": "发布新模型并推进融资。"
+          },
+          {
+            "title": "智谱筹备香港IPO融资",
+            "date": "2025-08-29",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/2025/08/29/chinas-zhipu-ai-is-prepping-a-hong-kong-ipo.html",
+            "summary": "筹备IPO并加速融资。"
+          }
+        ]
+      },
+      {
+        "name": "作业帮",
+        "industry": "社交娱乐",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 互动体验",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 6644139.0,
+          "downloads": 2604990.0,
+          "revenue": 6640153.68
+        },
+        "description": "中国在线教育平台，提供K12在线辅导、作业答疑与课程服务。",
+        "highlights": [
+          "MAU同比: 60.1%",
+          "应用数: 2",
+          "一级行业: 社交娱乐",
+          "二级行业: 企业服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 作业帮",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 社交娱乐 / 四级行业: 社交应用 / 五级行业: 互动体验",
+          "类别: Entertainment",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "IDC：作业帮学习平板市占领先",
+            "date": "2025-09-16",
+            "source": "bksns.com",
+            "url": "https://www.bksns.com/index.php/xw/523.html",
+            "summary": "IDC数据显示作业帮份额居前。"
+          },
+          {
+            "title": "作业帮学习机线上销量份额领先",
+            "date": "2025-09-20",
+            "source": "新浪财经",
+            "url": "https://finance.sina.com.cn/jjxw/2025-09-20/doc-infrcarp2204317.shtml",
+            "summary": "第三方监测显示线上销量份额居前。"
+          }
+        ]
+      },
+      {
+        "name": "点众",
+        "industry": "新兴媒体",
+        "industryPath": "一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 短剧平台",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 5756863.0,
+          "downloads": 6816348.0,
+          "revenue": 56225388.98
+        },
+        "description": "数字内容公司，起步于移动阅读，现重点布局网络短剧业务。",
+        "highlights": [
+          "MAU同比: 181.7%",
+          "应用数: 1",
+          "一级行业: 新兴媒体",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 点众",
+          "行业链路: 一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 短剧平台",
+          "类别: Entertainment",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "短剧出海平台竞争加剧",
+            "date": "2025-04-22",
+            "source": "搜狐科技/新浪财经",
+            "url": "https://finance.sina.com.cn/roll/2025-04-22/doc-inetzepa1074338.shtml",
+            "summary": "报道提及点众科技DreamBox等平台。"
+          },
+          {
+            "title": "海外短剧市场进入调整期",
+            "date": "2026-02-12",
+            "source": "36氪",
+            "url": "https://www.36kr.com/p/3680121647313415",
+            "summary": "DataEye披露海外短剧市场变化。"
+          }
+        ]
+      },
+      {
+        "name": "枫叶互动",
+        "industry": "新兴媒体",
+        "industryPath": "一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 短剧平台",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 5741449.0,
+          "downloads": 6369930.0,
+          "revenue": 82439429.34
+        },
+        "description": "海外短剧平台 ReelShort 的母公司，运营短剧内容与海外分发。",
+        "highlights": [
+          "MAU同比: 95.0%",
+          "应用数: 1",
+          "一级行业: 新兴媒体",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 枫叶互动",
+          "行业链路: 一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 短剧平台",
+          "类别: Entertainment",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "短剧出海平台竞争加剧",
+            "date": "2025-04-22",
+            "source": "搜狐科技/新浪财经",
+            "url": "https://finance.sina.com.cn/roll/2025-04-22/doc-inetzepa1074338.shtml",
+            "summary": "报道提及枫叶互动旗下ReelShort等。"
+          },
+          {
+            "title": "海外短剧市场进入调整期",
+            "date": "2026-02-12",
+            "source": "36氪",
+            "url": "https://www.36kr.com/p/3680121647313415",
+            "summary": "DataEye披露海外短剧市场变化。"
+          }
+        ]
+      },
+      {
+        "name": "英国休闲游戏开发公司",
+        "industry": "游戏",
+        "industryPath": "一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+        "outbound": "本地",
+        "metrics": {
+          "mau": 5336836.0,
+          "downloads": 1596666.0,
+          "revenue": 44298641.13
+        },
+        "description": "英国休闲游戏开发商（如 Supersonic Software 等），主要开发益智/休闲类移动游戏。",
+        "highlights": [
+          "MAU同比: -37.8%",
+          "应用数: 8",
+          "一级行业: 游戏",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 英国休闲游戏开发公司",
+          "行业链路: 一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+          "类别: Casual",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "英国推出Games London Accelerator 2026计划",
+            "date": "2025-10-30",
+            "source": "WN Hub",
+            "url": "https://wnhub.io/zh/news/other/item-49171",
+            "summary": "英国游戏加速器支持本土工作室。"
+          },
+          {
+            "title": "英国游戏公司批评政府支持不足",
+            "date": "2026-01-20",
+            "source": "WN Hub",
+            "url": "https://wnhub.io/zh/news/legal/item-49855",
+            "summary": "行业组织呼吁加强政策支持。"
+          }
+        ]
+      },
+      {
+        "name": "Crypto.com",
+        "industry": "数字金融",
+        "industryPath": "一级行业: 数金交传 / 二级行业: 数字金融 / 三级行业: 数字金融 / 四级行业: 数字金融 / 五级行业: 数字金融",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 4182854.0,
+          "downloads": 1133118.0,
+          "revenue": 0.0
+        },
+        "description": "Crypto.com 官方加密货币应用，可进行数字资产买卖与交易，并提供资金管理等功能。",
+        "highlights": [
+          "MAU同比: -3.3%",
+          "应用数: 1",
+          "一级行业: 数字金融",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: Crypto.com",
+          "行业链路: 一级行业: 数金交传 / 二级行业: 数字金融 / 三级行业: 数字金融 / 四级行业: 数字金融 / 五级行业: 数字金融",
+          "类别: Finance",
+          "数据期: 25Q3"
+        ],
+        "summary": "加密货币交易应用，支持买卖多种主流加密资产与相关金融功能。",
+        "summarySources": [
+          {
+            "label": "App Store - Crypto.com",
+            "url": "https://apps.apple.com/us/app/id1262148500"
+          }
+        ],
+        "news": [
+          {
+            "title": "Crypto.com获得CFTC衍生品全牌照",
+            "date": "2025-09-30",
+            "source": "Crypto.com",
+            "url": "https://crypto.com/us/company-news/cryptocom-becomes-first-major-crypto-platform-to-obtain-a-full-stack-of-cftc-derivatives-licenses",
+            "summary": "宣布取得DCM/FCM/DCO全套衍生品牌照。"
+          },
+          {
+            "title": "Crypto.com与DraftKings扩展预测市场合作",
+            "date": "2026-02-06",
+            "source": "DraftKings IR",
+            "url": "https://ir.aboutdraftkings.com/news/news-details/2026/DraftKings-Expands-Prediction-Markets-Catalog-in-Deal-With-Crypto-com/default.aspx",
+            "summary": "通过接入Crypto.com衍生品交易所扩展预测市场品类。"
+          }
+        ]
+      },
+      {
+        "name": "昆仑万维",
+        "industry": "新兴媒体",
+        "industryPath": "一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 互动体验",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 3875415.0,
+          "downloads": 3382776.0,
+          "revenue": 24765991.14
+        },
+        "description": "中国互联网与AI公司，业务涵盖信息分发、社交娱乐、游戏与AIGC等。",
+        "highlights": [
+          "MAU同比: 61.9%",
+          "应用数: 5",
+          "一级行业: 新兴媒体",
+          "二级行业: 社交娱乐",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 昆仑万维",
+          "行业链路: 一级行业: 泛互 / 二级行业: 新兴媒体 / 三级行业: 新兴媒体 / 四级行业: 新兴媒体 / 五级行业: 互动体验",
+          "类别: Music & Audio",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "昆仑万维发布2025年度业绩预告",
+            "date": "2026-01-30",
+            "source": "财中社",
+            "url": "https://m.caizhongshe.cn/news-7422928869143540890.html",
+            "summary": "公司预计2025年度亏损扩大，称加大AI研发与推广投入。"
+          },
+          {
+            "title": "昆仑万维发布Mureka V8音乐大模型",
+            "date": "2026-01-28",
+            "source": "AIbase",
+            "url": "https://news.aibase.com/zh/news/25052",
+            "summary": "公司发布Mureka V8音乐大模型，强调音质与可发布能力提升。"
+          }
+        ]
+      },
+      {
+        "name": "美图",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 创意工具",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 3617176.0,
+          "downloads": 3180908.0,
+          "revenue": 8800158.29
+        },
+        "description": "以影像与AI为核心的科技公司，提供照片/视频处理与创作工具。",
+        "highlights": [
+          "MAU同比: -4.1%",
+          "应用数: 5",
+          "一级行业: 生活服务",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 美图",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 创意工具",
+          "类别: Photography",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "美图扩展企业服务并推出新应用",
+            "date": "2026-01-22",
+            "source": "Meitu",
+            "url": "https://www.meitu.com/en/news/20",
+            "summary": "美图宣布扩展企业服务能力与产品矩阵。"
+          },
+          {
+            "title": "美图在 AWS Summit Indonesia 2025 展示 AI 创新",
+            "date": "2025-11-07",
+            "source": "Meitu",
+            "url": "https://www.meitu.com/en/news/19",
+            "summary": "美图展示 AI 技术与海外市场合作案例。"
+          }
+        ]
+      },
+      {
+        "name": "米哈游",
+        "industry": "游戏",
+        "industryPath": "一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 3408654.0,
+          "downloads": 868367.0,
+          "revenue": 46871729.620000005
+        },
+        "description": "中国游戏开发商，以《原神》《崩坏》系列等游戏著称。",
+        "highlights": [
+          "MAU同比: -40.9%",
+          "应用数: 5",
+          "一级行业: 游戏",
+          "二级行业: 社交娱乐",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 米哈游",
+          "行业链路: 一级行业: 泛互 / 二级行业: 游戏 / 三级行业: 游戏 / 四级行业: 游戏 / 五级行业: 游戏",
+          "类别: Adventure",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "《原神》5.4 版本“梦与月的交织”发布",
+            "date": "2026-02-03",
+            "source": "HoYoverse",
+            "url": "https://www.hoyoverse.com/en-us/news/139477",
+            "summary": "HoYoverse 发布《原神》5.4 版本更新内容与活动安排。"
+          },
+          {
+            "title": "《原神》5.3 版本“炽烈的还乡之火”发布",
+            "date": "2026-01-17",
+            "source": "HoYoverse",
+            "url": "https://www.hoyoverse.com/en-us/news/139037",
+            "summary": "HoYoverse 发布《原神》5.3 版本更新与玩法信息。"
+          }
+        ]
+      },
+      {
+        "name": "小米",
+        "industry": "生活服务",
+        "industryPath": "一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+        "outbound": "出海",
+        "metrics": {
+          "mau": 3368316.0,
+          "downloads": 323779.0,
+          "revenue": 114502.68
+        },
+        "description": "以智能手机、智能硬件与 IoT 平台为核心的消费电子公司，构建“手机+AIoT”生态。",
+        "highlights": [
+          "MAU同比: -34.3%",
+          "应用数: 10",
+          "一级行业: 生活服务",
+          "二级行业: 消费电子",
+          "数据期: 25Q3"
+        ],
+        "details": [
+          "客户名: 小米",
+          "行业链路: 一级行业: 泛互 / 二级行业: 网络服务 / 三级行业: 生活服务 / 四级行业: 生活工具 / 五级行业: 实用工具",
+          "类别: Tools",
+          "数据期: 25Q3"
+        ],
+        "news": [
+          {
+            "title": "小米宣布 2026 年 2 月全球新品发布活动",
+            "date": "2026-02-28",
+            "source": "Xiaomi",
+            "url": "https://www.mi.com/global/event/2026/xiaomi-launch-february-2026/",
+            "summary": "小米发布全球新品发布活动预告，并强调影像合作升级。"
+          },
+          {
+            "title": "小米 EV 公布 2 月交付超过 2 万辆",
+            "date": "2026-03-01",
+            "source": "CnEVPost",
+            "url": "https://cnevpost.com/2026/03/01/xiaomi-ev-delivers-over-20000-feb-2026/",
+            "summary": "小米 EV 公布 2 月交付数据，受春节与车型切换影响但仍保持规模。"
+          },
+          {
+            "title": "小米 17 在印度发布",
+            "date": "2026-03-11",
+            "source": "Economic Times",
+            "url": "https://m.economictimes.com/news/new-updates/xiaomi-17-launched-in-india-check-price-early-bird-offers-sale-date-leica-camera-setup-and-more-specs/articleshow/129441106.cms",
+            "summary": "小米在印度发布 17 系列，强调徕卡影像与旗舰性能卖点。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "country": {
+    "name": "阿联酋",
+    "slug": "united-arab-emirates",
+    "region": "中东",
+    "official": "阿拉伯联合酋长国",
+    "languages": [
+      "阿拉伯语",
+      "英语"
+    ],
+    "timezone": "UTC+4（阿布扎比）",
+    "currency": "AED（迪拉姆）"
+  },
+  "hero": {
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。重点覆盖宏观环境、云市场与竞争格局、营商环境与合规要点。",
+    "updateFrequency": "更新频率：季度更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：2026-02-13（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：中"
+  },
+  "executiveSummary": {
+    "marketPriority": "P1",
+    "entryMode": "本地合作伙伴 + 合规托管",
+    "timeToMarket": "9-15个月",
+    "investmentRange": "$6-12M",
+    "keyOpportunities": [
+      "政府数字化与智慧城市投入大，政务云需求持续释放",
+      "能源、金融与航空等大型集团数字化预算充足",
+      "区域性数据中心与云枢纽定位明确，适合区域总部",
+      "AI与数据平台需求旺盛，适合高端云服务"
+    ],
+    "criticalRisks": [
+      "PDPL 与自由区数据法规并存，合规复杂",
+      "本地市场规模有限，需定位区域枢纽",
+      "国际云与本地G42生态竞争激烈",
+      "成本水平高，对资金与合规要求高"
+    ],
+    "competitivePosition": "AWS/Azure主导高端市场，本地G42/Khazna生态在政企与主权云具优势。"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "US$0.51万亿",
+        "label": "GDP (2024)",
+        "trend": "↑",
+        "benchmark": "高收入经济体"
+      },
+      {
+        "value": "US$49,378",
+        "label": "人均 GDP (2024)",
+        "trend": "→",
+        "benchmark": "全球较高"
+      },
+      {
+        "value": "1088万",
+        "label": "人口 (2024)",
+        "trend": "↑",
+        "benchmark": "人口规模有限"
+      },
+      {
+        "value": "99.0%",
+        "label": "互联网普及率 (2025)",
+        "trend": "→",
+        "benchmark": "全球领先"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "政治稳定、政策连续性强，强调国家战略与数字化转型。",
+          "对外资友好，重点推动科技与AI产业。"
+        ],
+        "core": "核心判断：政策稳定、对外资友好，适合区域总部布局。"
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "高收入经济体，能源与服务业并重。",
+          "政府主导大型项目与基础设施投资。"
+        ],
+        "core": "核心判断：高端企业客户集中，但市场规模有限。"
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "外籍人口占比高，商业文化国际化。",
+          "数字消费与移动互联网使用强。"
+        ],
+        "core": "核心判断：区域枢纽属性强，适合跨国运营。"
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "数字政府与智慧城市建设领先。",
+          "本地数据中心与云生态快速扩张。"
+        ],
+        "core": "核心判断：高端云与AI服务需求旺盛。"
+      }
+    ]
+  },
+  "cloudMarket": {
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "约 28.96 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "大型企业与政府需求主导。",
+        "trend": "主权云与合规托管需求增加。",
+        "shape": "公有云 + 主权云并行。"
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "约 33.19 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "数据平台与AI开发需求显著。",
+        "trend": "向AI平台与行业平台升级。",
+        "shape": "公有云为主。"
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "约 50.14 亿元人民币（2025E）",
+        "cagr": "—",
+        "features": "企业数字化采购活跃。",
+        "trend": "行业SaaS与合规托管增长。",
+        "shape": "公有云 + 托管并存。"
+      }
+    ],
+    "note": "备注：按 2025-12-10 法国央行/ECB 参考汇率折算，1 USD ≈ 7.06 CNY。IaaS/PaaS/SaaS 规模来自 Statista。",
+    "chart": {
+      "title": "云市场结构（2025E）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        28.96,
+        33.19,
+        50.14
+      ],
+      "valuePrecision": 2
+    },
+    "marketShare": {
+      "source": "Gartner 2024 Market Share (Worldwide). Local金额=各国2025E市场规模×2024全球份额",
+      "unit": "人民币亿元",
+      "fx": "按各国 cloudMarket.note 的汇率折算",
+      "valuePrecision": 2,
+      "categories": [
+        {
+          "title": "IaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Amazon",
+              "value": 10.93,
+              "local": false
+            },
+            {
+              "name": "Microsoft",
+              "value": 6.93,
+              "local": false
+            },
+            {
+              "name": "Google",
+              "value": 2.62,
+              "local": false
+            },
+            {
+              "name": "Alibaba Group",
+              "value": 2.1,
+              "local": false
+            },
+            {
+              "name": "Huawei",
+              "value": 1.19,
+              "local": false
+            }
+          ]
+        },
+        {
+          "title": "SaaS 市场份额 Top 5",
+          "entries": [
+            {
+              "name": "Microsoft",
+              "value": 7.68,
+              "local": false
+            },
+            {
+              "name": "Salesforce",
+              "value": 5.18,
+              "local": false
+            },
+            {
+              "name": "SAP",
+              "value": 2.85,
+              "local": false
+            },
+            {
+              "name": "Oracle",
+              "value": 2.16,
+              "local": false
+            },
+            {
+              "name": "Workday",
+              "value": 1.75,
+              "local": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "厂商类型"
+    ],
+    "rows": [
+      [
+        "国际云：AWS",
+        "2022.08（Middle East - UAE）",
+        "本地区域",
+        "3",
+        "生态与产品广度",
+        "政府、金融、能源",
+        "IaaS/PaaS 领导者",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Microsoft Azure",
+        "2019.06（UAE North/Central）",
+        "本地区域",
+        "3+",
+        "企业级生态与混合云",
+        "政企、金融",
+        "企业级混合云",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Google Cloud",
+        "—",
+        "无本地区域",
+        "—",
+        "数据与AI平台",
+        "数字原生",
+        "AI驱动",
+        "国际云厂商"
+      ],
+      [
+        "国际云：Tencent Cloud",
+        "—",
+        "视国家而定/合作伙伴",
+        "—",
+        "游戏与社交生态、跨境服务能力",
+        "互联网、游戏、出海",
+        "跨境覆盖补充",
+        "国际云厂商"
+      ],
+      [
+        "本地云：G42/Khazna/e&",
+        "2010s",
+        "本地IDC",
+        "多城节点",
+        "主权云与本地渠道",
+        "政府、能源",
+        "主权云/托管",
+        "本地云厂商"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "AWS",
+      "bullets": [
+        "区域：Middle East (UAE) Region。",
+        "核心优势：产品线完整、安全合规认证成熟。",
+        "战略判断：高端客户首选底座之一。"
+      ]
+    },
+    {
+      "title": "Microsoft Azure",
+      "bullets": [
+        "区域：UAE North/UAE Central。",
+        "核心优势：企业软件生态与混合云能力。",
+        "战略判断：政企与大型集团优势明显。"
+      ]
+    },
+    {
+      "title": "Google Cloud",
+      "bullets": [
+        "区域：暂无本地Region。",
+        "核心优势：数据分析与AI能力。",
+        "战略判断：通过合作伙伴进入区域市场。"
+      ]
+    },
+    {
+      "title": "本地云（G42/Khazna/e&）",
+      "bullets": [
+        "发展历程：本地数据中心与主权云生态快速扩张。",
+        "核心优势：政府关系与合规能力强。",
+        "战略判断：政企与主权云的关键合作伙伴。"
+      ],
+      "fullSpan": true
+    }
+  ],
+  "industries": [
+    {
+      "title": "政府与公共服务",
+      "bullets": [
+        "现状：数字政府项目密集。",
+        "驱动：智慧城市与国家数字化战略。",
+        "趋势：政务云与数据平台持续投入。"
+      ]
+    },
+    {
+      "title": "能源与工业",
+      "bullets": [
+        "现状：大型能源集团数字化推进。",
+        "驱动：效率与安全需求。",
+        "趋势：工业云与AI应用增长。"
+      ]
+    },
+    {
+      "title": "金融服务",
+      "bullets": [
+        "现状：区域金融中心地位稳固。",
+        "驱动：合规与风控要求。",
+        "趋势：核心系统与数据平台上云。"
+      ]
+    },
+    {
+      "title": "航空与物流",
+      "bullets": [
+        "现状：航空与物流枢纽需求旺盛。",
+        "驱动：跨境贸易与供应链管理。",
+        "趋势：数据可视化与AI优化。"
+      ]
+    },
+    {
+      "title": "企业SaaS",
+      "bullets": [
+        "现状：大型企业SaaS采购能力强。",
+        "驱动：管理效率与合规要求。",
+        "趋势：行业SaaS与托管增长。"
+      ]
+    },
+    {
+      "title": "AI与数据平台",
+      "bullets": [
+        "现状：政府与大型集团AI投入高。",
+        "驱动：数据治理与创新需求。",
+        "趋势：大模型与AI平台投入持续。"
+      ]
+    }
+  ],
+  "business": {
+    "topCards": 2,
+    "tableAfterIndex": 2,
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "经贸合作稳定，科技合作空间大。",
+          "关键行业合规与安全审查需关注。",
+          "可通过本地合作与合规托管切入。"
+        ]
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "UAE Digital Government Strategy 2025 推动数字政府。",
+          "国家层面强调AI与数字化投资。"
+        ]
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "联邦层面《PDPL》明确个人数据保护规则。",
+          "DIFC/ADGM 等自由区有独立数据法规。",
+          "政企采购偏好本地主权云。"
+        ]
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "主管部门：TDRA、Digital Government Authority。",
+          "本地生态：G42/Khazna/e& 等企业主导。",
+          "国际云与本地生态深度合作。"
+        ]
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "行业影响"
+      ],
+      "rows": [
+        [
+          "数据/隐私",
+          "Federal Decree-Law No.45 of 2021 (PDPL)",
+          "政府",
+          "2021",
+          "个人数据保护与跨境规则",
+          "提高合规门槛"
+        ],
+        [
+          "数字政府",
+          "UAE Digital Government Strategy 2025",
+          "政府",
+          "2022",
+          "数字政府路线图",
+          "政务云需求上行"
+        ]
+      ]
+    }
+  },
+  "competitiveAnalysis": {
+    "marketStructure": "国际云主导高端市场，本地主权云在政企领域优势明显。",
+    "entryBarriers": {
+      "level": "中",
+      "factors": [
+        "主权云与合规要求",
+        "高成本运营",
+        "政企渠道门槛"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "政府与主权云",
+        "description": "提供合规托管与数据驻留方案",
+        "difficulty": "难"
+      },
+      {
+        "area": "AI平台",
+        "description": "提供高性能算力与行业AI解决方案",
+        "difficulty": "中"
+      }
+    ],
+    "partnershipLandscape": [
+      {
+        "partnerType": "本地云/IDC",
+        "keyPlayers": [
+          "Khazna",
+          "e&",
+          "Bayanat"
+        ],
+        "importance": "高"
+      }
+    ]
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "本地数据中心密集，适合区域枢纽",
+      "networkQuality": "5/5",
+      "powerReliability": "高",
+      "naturalDisasterRisk": "低"
+    },
+    "talentPool": {
+      "availability": "中",
+      "costLevel": "高",
+      "skillGaps": [
+        "云安全",
+        "AI平台"
+      ],
+      "educationSystem": "高端人才依赖国际化引进"
+    },
+    "ecosystem": {
+      "govRelations": "高",
+      "associations": [
+        "Dubai Chamber",
+        "DIFC"
+      ],
+      "events": [
+        "GITEX",
+        "AI Everything"
+      ],
+      "mediaChannels": [
+        "The National",
+        "Gulf News"
+      ]
+    },
+    "localPartners": [
+      {
+        "name": "Khazna Data Centers",
+        "type": "IDC",
+        "capabilities": "大型数据中心与主权云基础设施",
+        "coverage": "全国"
+      },
+      {
+        "name": "e& enterprise",
+        "type": "电信/云",
+        "capabilities": "企业网络与云服务",
+        "coverage": "全国"
+      }
+    ]
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "合规监管",
+        "description": "PDPL与自由区法规并存",
+        "probability": "中",
+        "impact": "高",
+        "mitigation": "本地合规团队与法律咨询",
+        "owner": "合规负责人"
+      },
+      {
+        "category": "成本压力",
+        "description": "高昂的人力与运营成本",
+        "probability": "高",
+        "impact": "中",
+        "mitigation": "聚焦高价值客户",
+        "owner": "财务负责人"
+      },
+      {
+        "category": "市场规模",
+        "description": "本地市场规模有限",
+        "probability": "中",
+        "impact": "中",
+        "mitigation": "定位区域枢纽",
+        "owner": "区域负责人"
+      },
+      {
+        "category": "竞争加剧",
+        "description": "国际云与本地主权云竞争",
+        "probability": "高",
+        "impact": "中",
+        "mitigation": "差异化行业方案",
+        "owner": "销售负责人"
+      }
+    ],
+    "overallRiskScore": 6
+  },
+  "sources": [
+    {
+      "title": "宏观与互联网",
+      "links": [
+        {
+          "label": "TheGlobalEconomy: UAE GDP 2024",
+          "url": "https://www.theglobaleconomy.com/UAE/GDP_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: UAE GDP per Capita 2024",
+          "url": "https://www.theglobaleconomy.com/UAE/GDP_per_capita_current_USD/"
+        },
+        {
+          "label": "TheGlobalEconomy: UAE Population 2024",
+          "url": "https://www.theglobaleconomy.com/UAE/Population/"
+        },
+        {
+          "label": "Datareportal Digital 2026 UAE",
+          "url": "https://datareportal.com/reports/digital-2026-united-arab-emirates"
+        }
+      ]
+    },
+    {
+      "title": "云市场规模与方法",
+      "links": [
+        {
+          "label": "Statista Public Cloud UAE 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/united-arab-emirates"
+        },
+        {
+          "label": "Statista IaaS UAE 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/infrastructure-as-a-service/united-arab-emirates"
+        },
+        {
+          "label": "Statista PaaS UAE 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/platform-as-a-service/united-arab-emirates"
+        },
+        {
+          "label": "Statista SaaS UAE 2025",
+          "url": "https://www.statista.com/outlook/tmo/public-cloud/software-as-a-service/united-arab-emirates"
+        },
+        {
+          "label": "Banque de France: ECB FX Rates 2025-12-10 (USD/CNY via EUR)",
+          "url": "https://www.banque-france.fr/en/statistics/exchange-rates/euro-foreign-exchange-reference-rates"
+        }
+      ]
+    },
+    {
+      "title": "政策与合规",
+      "links": [
+        {
+          "label": "UAE Personal Data Protection Law (PDPL)",
+          "url": "https://u.ae/en/about-the-uae/digital-uae/personal-data-protection-law"
+        },
+        {
+          "label": "UAE Digital Government Strategy 2025",
+          "url": "https://u.ae/en/about-the-uae/digital-uae/digital-government-strategy"
+        }
+      ]
+    },
+    {
+      "title": "云基础设施",
+      "links": [
+        {
+          "label": "AWS Global Infrastructure Regions",
+          "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+        },
+        {
+          "label": "Microsoft Azure Global Infrastructure",
+          "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/"
+        },
+        {
+          "label": "Google Cloud Locations",
+          "url": "https://cloud.google.com/about/locations"
+        },
+        {
+          "label": "AWS UAE Region launch (2022-08-29)",
+          "url": "https://press.aboutamazon.com/2022/8/aws-launches-region-in-the-united-arab-emirates"
+        },
+        {
+          "label": "Microsoft Azure UAE regions GA (2019-06-19)",
+          "url": "https://news.microsoft.com/en-xm/2019/06/19/microsoft-cloud-datacenter-regions-now-available-in-the-uae-to-help-fuel-the-middle-easts-future-economic-ambitions/"
+        }
+      ]
+    },
+    {
+      "title": "本地云与IDC",
+      "links": [
+        {
+          "label": "Khazna Data Centers",
+          "url": "https://www.khazna.ae/"
+        },
+        {
+          "label": "e& enterprise",
+          "url": "https://www.eand.com/en/solutions/enterprise.html"
+        }
+      ]
+    }
+  ],
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  },
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": []
+  }
+}

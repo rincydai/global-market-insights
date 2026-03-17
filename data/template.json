@@ -1,0 +1,643 @@
+{
+  "country": {
+    "name": "TODO",
+    "slug": "todo",
+    "region": "TODO（如：东南亚/中东/拉美/欧洲/非洲）",
+    "official": "TODO（官方全称）",
+    "languages": [
+      "TODO"
+    ],
+    "timezone": "TODO（如：UTC+8）",
+    "currency": "TODO（如：USD）"
+  },
+  "hero": {
+    "tag": "全球市场洞察扫描 · TODO",
+    "title": "全球市场洞察扫描 —— TODO",
+    "subtitle": "面向中国大型科技公司与云计算厂商的战略情报版一页式报告。",
+    "updateFrequency": "更新频率：季度更新 / 半年更新"
+  },
+  "meta": {
+    "usage": "用途：高层战略决策 / 出海评估 / 投委会参考",
+    "version": "版本：YYYY-MM-DD（本地时间）",
+    "scope": "范围：公共信息 + 市场估算（来源见文末）",
+    "readingTip": "建议阅读方式：先看每节“核心判断”，再下探细节",
+    "confidenceLevel": "数据可信度：高/中/低"
+  },
+  "executiveSummary": {
+    "marketPriority": "TODO（P0=战略重点/P1=重点进入/P2=选择进入/P3=观望）",
+    "entryMode": "TODO（如：独立设点/合资合作/渠道代理）",
+    "timeToMarket": "TODO（如：6-12个月）",
+    "investmentRange": "TODO（如：$5-10M）",
+    "keyOpportunities": [
+      "TODO：核心机会点1",
+      "TODO：核心机会点2",
+      "TODO：核心机会点3"
+    ],
+    "criticalRisks": [
+      "TODO：关键风险1",
+      "TODO：关键风险2",
+      "TODO：关键风险3"
+    ],
+    "competitivePosition": "TODO：竞争态势简评（一句话）"
+  },
+  "macro": {
+    "stats": [
+      {
+        "value": "TODO",
+        "label": "TODO",
+        "trend": "↑/↓/→",
+        "benchmark": "TODO（对比基准）"
+      },
+      {
+        "value": "TODO",
+        "label": "TODO",
+        "trend": "↑/↓/→",
+        "benchmark": "TODO"
+      },
+      {
+        "value": "TODO",
+        "label": "TODO",
+        "trend": "↑/↓/→",
+        "benchmark": "TODO"
+      },
+      {
+        "value": "TODO",
+        "label": "TODO",
+        "trend": "↑/↓/→",
+        "benchmark": "TODO"
+      }
+    ],
+    "cards": [
+      {
+        "title": "政治环境",
+        "paragraphs": [
+          "TODO",
+          "TODO"
+        ],
+        "core": "核心判断：TODO",
+        "score": 0,
+        "indicators": {
+          "stability": 0,
+          "growth": 0,
+          "openness": 0
+        }
+      },
+      {
+        "title": "经济环境",
+        "paragraphs": [
+          "TODO",
+          "TODO",
+          "TODO"
+        ],
+        "core": "核心判断：TODO",
+        "score": 0,
+        "indicators": {
+          "stability": 0,
+          "growth": 0,
+          "openness": 0
+        }
+      },
+      {
+        "title": "社会环境",
+        "paragraphs": [
+          "TODO",
+          "TODO"
+        ],
+        "core": "核心判断：TODO",
+        "score": 0,
+        "indicators": {
+          "stability": 0,
+          "growth": 0,
+          "openness": 0
+        }
+      },
+      {
+        "title": "技术环境",
+        "paragraphs": [
+          "TODO",
+          "TODO",
+          "TODO"
+        ],
+        "core": "核心判断：TODO",
+        "score": 0,
+        "indicators": {
+          "stability": 0,
+          "growth": 0,
+          "openness": 0
+        }
+      }
+    ]
+  },
+  "cloudMarket": {
+    "overview": {
+      "totalMarketSize": "TODO（如：$1.2bn）",
+      "cagr": "TODO（如：24%）",
+      "penetrationRate": "TODO（如：15%）",
+      "maturityStage": "TODO（萌芽/成长/成熟）"
+    },
+    "cards": [
+      {
+        "tag": "IaaS",
+        "marketSize": "TODO",
+        "cagr": "TODO",
+        "features": "TODO",
+        "trend": "TODO",
+        "shape": "TODO",
+        "shareByType": {
+          "public": "TODO%",
+          "private": "TODO%",
+          "hybrid": "TODO%"
+        },
+        "topUseCases": [
+          "TODO",
+          "TODO",
+          "TODO"
+        ]
+      },
+      {
+        "tag": "PaaS",
+        "marketSize": "TODO",
+        "cagr": "TODO",
+        "features": "TODO",
+        "trend": "TODO",
+        "shape": "TODO",
+        "shareByType": {
+          "public": "TODO%",
+          "private": "TODO%",
+          "hybrid": "TODO%"
+        },
+        "topUseCases": [
+          "TODO",
+          "TODO",
+          "TODO"
+        ]
+      },
+      {
+        "tag": "SaaS",
+        "marketSize": "TODO",
+        "cagr": "TODO",
+        "features": "TODO",
+        "trend": "TODO",
+        "shape": "TODO",
+        "shareByType": {
+          "public": "TODO%",
+          "private": "TODO%",
+          "hybrid": "TODO%"
+        },
+        "topUseCases": [
+          "TODO",
+          "TODO",
+          "TODO"
+        ]
+      }
+    ],
+    "customerSegments": [
+      {
+        "segment": "TODO（如：互联网企业）",
+        "size": "TODO（如：40%）",
+        "characteristics": "TODO",
+        "painPoints": [
+          "TODO",
+          "TODO"
+        ],
+        "buyingCriteria": [
+          "TODO",
+          "TODO"
+        ]
+      }
+    ],
+    "pricingSensitivity": {
+      "level": "高/中/低",
+      "benchmarkVsGlobal": "TODO（如：期望7-8折）",
+      "paymentPreferences": [
+        "TODO",
+        "TODO"
+      ]
+    },
+    "note": "TODO",
+    "chart": {
+      "title": "云市场结构（YYYYE）",
+      "type": "bar",
+      "unit": "人民币亿元",
+      "labels": [
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ],
+      "values": [
+        0,
+        0,
+        0
+      ],
+      "valuePrecision": 2,
+      "note": "TODO（如：按 1 USD = 7.0 CNY 估算）"
+    }
+  },
+  "vendorsTable": {
+    "headers": [
+      "厂商",
+      "进入时间",
+      "本地数据中心",
+      "可用区数量",
+      "核心优势",
+      "重点行业",
+      "战略定位",
+      "市场份额"
+    ],
+    "rows": [
+      [
+        "TODO",
+        "TODO",
+        "TODO",
+        "TODO",
+        "TODO",
+        "TODO",
+        "TODO",
+        "TODO%"
+      ]
+    ]
+  },
+  "vendors": [
+    {
+      "title": "TODO",
+      "category": "TODO（国际云/本地云/新进入者）",
+      "bullets": [
+        "TODO：发展历程",
+        "TODO：可用区数量",
+        "TODO：核心优势",
+        "TODO：发展现状",
+        "TODO：重点客户",
+        "TODO：战略判断"
+      ],
+      "swot": {
+        "strengths": [
+          "TODO",
+          "TODO"
+        ],
+        "weaknesses": [
+          "TODO",
+          "TODO"
+        ],
+        "opportunities": [
+          "TODO",
+          "TODO"
+        ],
+        "threats": [
+          "TODO",
+          "TODO"
+        ]
+      },
+      "fullSpan": false
+    }
+  ],
+  "competitiveAnalysis": {
+    "marketStructure": "TODO（寡头垄断/充分竞争/新兴市场）",
+    "entryBarriers": {
+      "level": "高/中/低",
+      "factors": [
+        "TODO",
+        "TODO",
+        "TODO"
+      ]
+    },
+    "differentiationOpportunities": [
+      {
+        "area": "TODO（如：垂直行业）",
+        "description": "TODO",
+        "difficulty": "易/中/难"
+      }
+    ],
+    "partnershipLandscape": [
+      {
+        "partnerType": "TODO（如：系统集成商）",
+        "keyPlayers": [
+          "TODO",
+          "TODO"
+        ],
+        "importance": "高/中/低"
+      }
+    ]
+  },
+  "industries": [
+    {
+      "title": "游戏",
+      "marketSize": "TODO（该行业云支出）",
+      "growth": "TODO（增速）",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    },
+    {
+      "title": "社交娱乐",
+      "marketSize": "TODO",
+      "growth": "TODO",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    },
+    {
+      "title": "电商与生活服务",
+      "marketSize": "TODO",
+      "growth": "TODO",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    },
+    {
+      "title": "金融科技",
+      "marketSize": "TODO",
+      "growth": "TODO",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    },
+    {
+      "title": "政企市场",
+      "marketSize": "TODO",
+      "growth": "TODO",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    },
+    {
+      "title": "AI与新技术",
+      "marketSize": "TODO",
+      "growth": "TODO",
+      "bullets": [
+        "TODO：现状",
+        "TODO：驱动因素",
+        "TODO：趋势"
+      ],
+      "cloudAdoption": "早期/成长/成熟",
+      "regulatoryComplexity": "高/中/低",
+      "competitiveIntensity": "高/中/低",
+      "strategicPriority": "P0/P1/P2/P3"
+    }
+  ],
+  "hotApps": {
+    "filters": {
+      "industries": [
+        "全部",
+        "游戏",
+        "电商",
+        "金融"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": [
+      {
+        "name": "TODO：应用名称",
+        "industry": "TODO：行业",
+        "industryPath": "一级/二级/三级/四级/五级",
+        "outbound": "出海/本地",
+        "metrics": {
+          "mau": "TODO",
+          "downloads": "TODO",
+          "revenue": "TODO"
+        },
+        "description": "TODO：应用简介",
+        "highlights": [
+          "TODO：场景",
+          "TODO：增长/规模"
+        ],
+        "details": [
+          "TODO：类别/发行商/数据期等"
+        ]
+      }
+    ]
+  },
+  "topCustomers": {
+    "filters": {
+      "industries": [
+        "全部",
+        "游戏",
+        "电商",
+        "金融"
+      ],
+      "outbound": [
+        "全部",
+        "出海",
+        "本地"
+      ]
+    },
+    "items": [
+      {
+        "name": "TODO：客户名称",
+        "industry": "TODO：行业",
+        "industryPath": "一级/二级/三级/四级/五级",
+        "outbound": "出海/本地",
+        "metrics": {
+          "mau": "TODO",
+          "downloads": "TODO",
+          "revenue": "TODO"
+        },
+        "description": "TODO：客户画像",
+        "highlights": [
+          "TODO：规模",
+          "TODO：合作偏好"
+        ],
+        "details": [
+          "TODO：类别/应用数/数据期等"
+        ]
+      }
+    ]
+  },
+  "business": {
+    "topCards": 2,
+    "tableAfterIndex": 2,
+    "cards": [
+      {
+        "title": "国家关系（中国视角）",
+        "bullets": [
+          "TODO：双边关系",
+          "TODO：经贸合作",
+          "TODO：风险评估"
+        ],
+        "risk": "高/中/低",
+        "mitigation": "TODO：缓解措施"
+      },
+      {
+        "title": "政策导向",
+        "bullets": [
+          "TODO：数字化政策",
+          "TODO：产业政策",
+          "TODO：外资政策"
+        ],
+        "risk": "高/中/低",
+        "mitigation": "TODO：缓解措施"
+      },
+      {
+        "title": "监管与合规",
+        "bullets": [
+          "TODO：数据合规",
+          "TODO：安全审查",
+          "TODO：行业准入"
+        ],
+        "risk": "高/中/低",
+        "mitigation": "TODO：缓解措施"
+      },
+      {
+        "title": "产业生态",
+        "bullets": [
+          "TODO：行业协会",
+          "TODO：关键展会",
+          "TODO：媒体渠道",
+          "TODO：人才市场",
+          "TODO：合作伙伴"
+        ],
+        "risk": "高/中/低",
+        "mitigation": "TODO：机会说明"
+      }
+    ],
+    "industryPolicies": {
+      "title": "行业专项政策（节选）",
+      "headers": [
+        "行业",
+        "政策名称",
+        "发布机构",
+        "时间",
+        "核心要求",
+        "影响",
+        "合规成本"
+      ],
+      "rows": [
+        [
+          "TODO",
+          "TODO",
+          "TODO",
+          "TODO",
+          "TODO",
+          "TODO",
+          "TODO"
+        ]
+      ]
+    },
+    "geopoliticalFactors": {
+      "usTensions": "TODO：与美国关系评估",
+      "chinaTensions": "TODO：与中国关系评估",
+      "dataLocalization": "TODO：数据本地化要求",
+      "sanctions": "TODO：受制裁情况"
+    }
+  },
+  "operationalReadiness": {
+    "infrastructure": {
+      "dcAvailability": "TODO：数据中心可用性",
+      "networkQuality": "TODO：网络质量评分（1-5）",
+      "powerReliability": "TODO：电力可靠性",
+      "naturalDisasterRisk": "TODO：自然灾害风险"
+    },
+    "talentPool": {
+      "availability": "高/中/低",
+      "costLevel": "TODO（对比全球平均）",
+      "skillGaps": [
+        "TODO",
+        "TODO"
+      ],
+      "educationSystem": "TODO：教育体系评价"
+    },
+    "ecosystem": {
+      "govRelations": "高/中/低（重要性）",
+      "associations": [
+        "TODO",
+        "TODO"
+      ],
+      "events": [
+        "TODO",
+        "TODO"
+      ],
+      "mediaChannels": [
+        "TODO",
+        "TODO"
+      ]
+    },
+    "localPartners": [
+      {
+        "name": "TODO",
+        "type": "IDC/SI/ISV/分销",
+        "capabilities": "TODO",
+        "coverage": "TODO"
+      }
+    ]
+  },
+  "riskAssessment": {
+    "risks": [
+      {
+        "category": "TODO（如：地缘政治）",
+        "description": "TODO",
+        "probability": "高/中/低",
+        "impact": "高/中/低",
+        "mitigation": "TODO",
+        "owner": "TODO"
+      }
+    ],
+    "overallRiskScore": 0
+  },
+  "sources": [
+    {
+      "title": "核心宏观与人口",
+      "links": [
+        {
+          "label": "TODO",
+          "url": "https://example.com",
+          "date": "TODO",
+          "reliability": "A/B/C"
+        }
+      ]
+    }
+  ],
+  "appendix": {
+    "glossary": [
+      {
+        "term": "TODO",
+        "definition": "TODO"
+      }
+    ],
+    "methodology": "TODO：调研方法论说明",
+    "contributors": [
+      "TODO"
+    ],
+    "changelog": [
+      {
+        "version": "1.0",
+        "date": "YYYY-MM-DD",
+        "changes": [
+          "TODO"
+        ]
+      }
+    ]
+  }
+}
